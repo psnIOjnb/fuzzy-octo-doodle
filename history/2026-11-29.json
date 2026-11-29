@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T01:32:15Z",
+  "publications": [
+    {
+      "id": "428832B8-B069-58E5-B04B-3026A0A6ADDA",
+      "title": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
+      "summary": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
+      "regulatorCode": "SEBI",
+      "regulatorName": "Securities and Exchange Board of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-11-29T01:31:45Z",
+      "documentType": "Publication",
+      "impactScore": 5.0,
+      "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html",
+      "tags": [
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "0F03AC7B-CBA6-57C1-9BFD-5E3AD4CACB6F",
+      "title": "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market Infrastructure Institutions (MIIs)",
+      "summary": "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market Infrastructure Institutions (MIIs)",
+      "regulatorCode": "SEBI",
+      "regulatorName": "Securities and Exchange Board of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-11-29T01:31:45Z",
+      "documentType": "Consultation Paper",
+      "impactScore": 6.0,
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/clarification-on-certain-media-reports-regarding-consultation-paper-on-strengthening-the-governance-of-market-infrastructure-institutions-miis-_105978.html",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "D76CDF49-ACC5-5C10-9641-0225765A84F1",
+      "title": "Boris Vujčić: Interview with Kurier",
+      "summary": "European Central Bank published: Boris Vujčić: Interview with Kurier",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-11-28T08:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    }
+  ]
+}
