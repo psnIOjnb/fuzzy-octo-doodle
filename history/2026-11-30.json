@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T02:08:31Z",
+  "publications": [
+    {
+      "id": "9A09EA4A-4CF7-552D-A176-7900332D5E86",
+      "title": "Payment and Settlement Statistics (Oct.)",
+      "summary": "Bank of Japan published: Payment and Settlement Statistics (Oct.)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-11-30T02:00:00Z",
+      "documentType": "Report",
+      "impactScore": 3.5,
+      "url": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf",
+      "tags": [
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "47E6C3DF-A1F2-50FA-BB68-2946D1D7C051",
+      "title": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
+      "summary": "Bank of Japan published: Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-11-30T01:05:00Z",
+      "documentType": "Speech",
+      "impactScore": 1.5,
+      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "6BF6E02E-DDE3-5CCB-9EE4-1AE536BCE350",
+      "title": "Monthly Authorised Deposit-taking Institution Statistics",
+      "summary": "Breadcrumb Home Statistical Publication Monthly Authorised Deposit-taking Institution Statistics Banking Published 30 November 2026 Print On this page On this page The Monthly Authorised Deposit-taking Institution Statistics (MADIS) publication provides selected information on the banking business of individual banks within the domestic market. Monthly authorised deposit-taking institution statistics October 2026 XLSX 329.89 KB ‧ 30 November 2026 Monthly authorised deposit-taking institution statistics back-series March 2019 - October 2026 XLSX 2.62 MB ‧ 30 November 2026 Monthly authorised deposit-taking institution statistics glossary PDF 72.36 KB ‧ 29 January 2021 Next release 4 January 2027 (November 2026 edition) Historical data Balance sheet data prior to July 2019 were published in the Monthly Banking Statistics Monthly banking statistics June 2019 back series XLSX 25.17 MB ‧ 8 Sep",
+      "regulatorCode": "APRA",
+      "regulatorName": "Australian Prudential Regulation Authority",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-11-29T23:00:00Z",
+      "documentType": "Report",
+      "impactScore": 5.0,
+      "url": "https://www.apra.gov.au/news-and-publications/monthly-authorised-deposit-taking-institution-statistics",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "428832B8-B069-58E5-B04B-3026A0A6ADDA",
+      "title": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
+      "summary": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
+      "regulatorCode": "SEBI",
+      "regulatorName": "Securities and Exchange Board of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-11-29T01:31:45Z",
+      "documentType": "Publication",
+      "impactScore": 5.0,
+      "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html",
+      "tags": [
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "0F03AC7B-CBA6-57C1-9BFD-5E3AD4CACB6F",
+      "title": "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market Infrastructure Institutions (MIIs)",
+      "summary": "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market Infrastructure Institutions (MIIs)",
+      "regulatorCode": "SEBI",
+      "regulatorName": "Securities and Exchange Board of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-11-29T01:31:45Z",
+      "documentType": "Consultation Paper",
+      "impactScore": 6.0,
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/clarification-on-certain-media-reports-regarding-consultation-paper-on-strengthening-the-governance-of-market-infrastructure-institutions-miis-_105978.html",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    }
+  ]
+}
