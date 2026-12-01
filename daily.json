@@ -1,7 +1,453 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T02:08:31Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T09:31:25Z",
   "publications": [
+    {
+      "id": "BE6D4338-5E7B-5486-81FD-9C69269C6BDE",
+      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 01, 2026",
+      "summary": "Tenor 1-day Notified Amount (in &#8377; crore) 1,00,000 Total amount of bids received (in &#8377; crore) 34,492 Amount allotted (in &#8377; crore) 34,492 Cut off Rate (%) 5.51 Weighted Average Rate (%) 5.51 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1611",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-01T10:25:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64089",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "72984D82-FAFA-5E6C-8FA1-7CCF70CA56CD",
+      "title": "ESMA and national authorities to examine the use of AI in investment services",
+      "summary": "ESMA and national authorities to examine the use of AI in investment services 01 December 2026 Investor protection The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, will launch a Common Supervisory Action (CSA) with national competent authorities (NCAs) to examine how firms use artificial intelligence (AI) and other innovative technologies when providing investment services. The exercise will look at how firms use these technologies, manage potential risks for investors, and ensure compliance with MiFID II requirements, including through appropriate governance, controls, and safeguards. It will also help ESMA and NCAs better understand the use of AI in investment services across the EU and identify emerging supervisory challenges. The CSA will focus on three areas: Use of AI in investment services. How chatbots and virtual assistan",
+      "regulatorCode": "ESMA",
+      "regulatorName": "European Securities and Markets Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-01T09:31:02Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "AA5CA8A3-D64E-5CC8-A6E5-8A20AEF820A5",
+      "title": "Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents",
+      "summary": "Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents 30 November 2026 Board of Appeal Joint Committee The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA – the ESAs) has dismissed an appeal brought by Insurance Joint-Stock Company DallBogg: Life and Health AD (DallBogg) against the European Insurance and Occupational Pensions Authority (EIOPA). The appeal concerned EIOPA’s decision on a request for public access to documents under Regulation (EC) No 1049/2001. The request related to documents exchanged between national supervisory authorities through a cooperation platform established by EIOPA, as well as related documents held by EIOPA. EIOPA had refused public access to a number of the requested documents, while granting full or partial access to others. The Board of Appeal concluded that EIOPA’s d",
+      "regulatorCode": "ESMA",
+      "regulatorName": "European Securities and Markets Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-01T09:31:02Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa",
+      "tags": [
+        "Trade Reporting",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "85F6CA23-59E7-5DB1-A2B7-B8A70F08CC13",
+      "title": "Money Market Operations as on November 30, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,61,237.84 5.66 4.30-5.99 I. Call Money 13,458.40 5.72 4.30-5.85 II. Triparty Repo 5,43,690.00 5.64 5.20-5.76 III. Market Repo 1,95,454.19 5.70 4.50-5.90 IV. Repo in Corporate Bond 8,635.25 5.87 5.80-5.99 B. Term Segment I. Notice Money ** 222.20 5.48 5.05-5.72 II. Term Money @@ 650.50 - 5.80-8.00 III. Triparty Repo 1,000.00 5.76 5.70-5.80 IV. Market Repo 52.75 6.25 6.25-6.25 V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation Mon, 30/11/2026 ",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-01T09:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 5.9,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64088",
+      "tags": [
+        "Margin",
+        "Clearing Obligation",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "0E371311-451C-5320-8384-075898B155CC",
+      "title": "Piero Cipollone: Interview with The Banker",
+      "summary": "European Central Bank published: Piero Cipollone: Interview with The Banker",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-12-01T08:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "5B082CBB-3EEC-52BE-86BC-7B5B09474E52",
+      "title": "Bond Market Survey (November 2026)",
+      "summary": "Bank of Japan published: Bond Market Survey (November 2026)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-01T07:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "083C0A86-3947-561B-8144-AB8CF92C884D",
+      "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
+      "summary": "Bank of Japan published: Renewal of Bilateral Swap Arrangement between Japan and Korea",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-01T05:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 5.0,
+      "url": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "54D0DB4C-D684-50B9-9C15-B293F4A2BB35",
+      "title": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
+      "summary": "Bank of Japan published: Sources of Changes in Current Account Balances and Market Operations (Nov.)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-01T04:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "EACCECA0-9F54-51BE-8994-63F692320A8B",
+      "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 01, 2026",
+      "summary": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Tuesday, December 01, 2026, as under: Sl. No. Notified Amount (&#8377; crore) Tenor (day) Window Timing Date of Reversal 1 1,00,000 1 09:30 AM to 10:00 AM December 02, 2026 (Wednesday) 2. The operational guidelines for the auction will be same as given in Reserve Bank's Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1608",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-11-30T19:30:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64086",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "94D6FA35-FF09-5269-8935-8FE2F551BC03",
+      "title": "Revision of Effective date of amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited",
+      "summary": "The Reserve Bank of India, vide its Order dated October 16, 2026 , had sanctioned the Scheme of Amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) (Transferor Bank) with RBL Bank Limited (Transferee Bank), with December 01, 2026, as the Effective Date of amalgamation. Pursuant to the request received from the banks, the Reserve Bank has now revised the Effective date of amalgamation from December 01, 2026 to April 01, 2027. Accordingly, all the Indian branches of Emirates NBD Bank (P.J.S.C.) will function as branches of RBL Bank Limited with effect from April 01, 2027. (Brij Raj) Chief General Manager Press Release: 2026-2027/1607",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-11-30T18:40:00Z",
+      "documentType": "Publication",
+      "impactScore": 5.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64085",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "7205B9EA-899F-5BD3-A71D-76C2E242496C",
+      "title": "Auction of Government of India Dated Securities",
+      "summary": "Government of India (GoI) has announced the sale (re-issue) of two dated securities for a notified amount of &#8377;36,000 crore as per the following details: Sr No Security Date of Repayment Notified Amount (&#8377; Crore) GoI specific Notification Auction Date Settlement Date 1 7.06% GS 2041 Jul 27, 2041 23,000 F.No.4(1)-B(W&M)/2026 dated November 30, 2026 December 04, 2026 (Friday) December 07, 2026 (Monday) 2 7.43% GS 2076 Jan 19, 2076 13,000 Total 36,000 2. GoI will have the option to retain additional subscription up to &#8377;2,000 crore against each security mentioned above. 3. The securities will be sold through Reserve Bank of India Mumbai Office, Fort, Mumbai &ndash; 400001. The sale will be subject to the terms and conditions spelt out in the &lsquo;Specific Notification' mentioned above and the General Notification F.No.4(2)&ndash;B(W&M)/2018, dated March 26, 2025 . 4. The a",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-11-30T18:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64083",
+      "tags": [
+        "Trade Reporting",
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "228EC17E-D071-5DE1-8505-DD82A8195FD7",
+      "title": "Financial capability in a digital age",
+      "summary": "Speech by Nikhil Rathi, FCA chief executive at the Future of Financial Capability and Financial Services. Today in Newcastle, I've seen how technology is reshaping financial lives, and heard from those seeing the effects first-hand. It’s reinforced just how much financial decision-making has changed. Teenagers get financial advice from 30-second videos. Parents are served ads promising to wipe out their debts in seconds.And retirees watch familiar faces tell them their money is at risk, unaware the face was generated by AI.They may not have opened their phones intending to make a financial decision.But that’s where they’re increasingly finding us: online, alongside everything else competing for our attention.Last year, I set out the links between financial inclusion and financial capability.The cost of living makes acting on them more urgent now.So let’s make sense of it – and the FCA’s ",
+      "regulatorCode": "FCA",
+      "regulatorName": "Financial Conduct Authority",
+      "region": "Europe",
+      "publicationDate": "2026-11-30T17:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.fca.org.uk/news/speeches/financial-capability-digital-age",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "D26B49E5-C97C-5706-936D-D37962F8694B",
+      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "summary": "European Systemic Risk Board published: Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "regulatorCode": "ESRB",
+      "regulatorName": "European Systemic Risk Board",
+      "region": "Europe",
+      "publicationDate": "2026-11-30T16:30:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.esrb.europa.eu//news/speeches/date/2026/html/esrb.sp261130~68d08bbaf4.en.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "7630E089-0C8E-5F9F-B343-60C61A2C908D",
+      "title": "Pension Plan for Federally Appointed Judges as at 31 March 2025",
+      "summary": "Pension Plan for Federally Appointed Judges as at 31 March 2025 Melody.Mazerolle@osfi-bsif.gc.ca Mon, 11/30/2026 - 09:38 Date November 30, 2026 Link /en/oca/actuarial-reports/pension-plan-federally-appointed-judges-31-march-2025",
+      "regulatorCode": "OSFI",
+      "regulatorName": "Office of the Superintendent of Financial Institutions",
+      "region": "Americas",
+      "publicationDate": "2026-11-30T14:38:09Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.osfi-bsif.gc.ca/en/pension-plan-federally-appointed-judges-31-march-2025",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "4884A24B-7E0D-5113-8552-8284B7D66A21",
+      "title": "Pension Plans for the Canadian Forces – Regular Force and Reserve Force as at 31 March 2025",
+      "summary": "Pension Plans for the Canadian Forces – Regular Force and Reserve Force as at 31 March 2025 Pauline.Semaan@osfi-bsif.gc.ca Mon, 11/30/2026 - 09:37 Date November 30, 2026 Link /en/oca/actuarial-reports/pension-plans-canadian-forces-regular-force-reserve-f…",
+      "regulatorCode": "OSFI",
+      "regulatorName": "Office of the Superintendent of Financial Institutions",
+      "region": "Americas",
+      "publicationDate": "2026-11-30T14:37:54Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.osfi-bsif.gc.ca/en/pension-plans-canadian-forces-regular-force-reserve-force-31-march-2025",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "DCD797CA-DECF-58AF-97A2-C77D7BAC11F6",
+      "title": "Pension Plan for the Members of Parliament as at 31 March 2025",
+      "summary": "Pension Plan for the Members of Parliament as at 31 March 2025 Pauline.Semaan@osfi-bsif.gc.ca Mon, 11/30/2026 - 09:35 Date November 30, 2026 Link /en/oca/actuarial-reports/pension-plan-members-parliament-31-march-2025",
+      "regulatorCode": "OSFI",
+      "regulatorName": "Office of the Superintendent of Financial Institutions",
+      "region": "Americas",
+      "publicationDate": "2026-11-30T14:35:12Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.osfi-bsif.gc.ca/en/pension-plan-members-parliament-31-march-2025",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "2FD10AC1-F146-54DE-9843-BBC8FCE00254",
+      "title": "Regular Force Death Benefit Account as at 31 March 2025",
+      "summary": "Regular Force Death Benefit Account as at 31 March 2025 Melody.Mazerolle@osfi-bsif.gc.ca Mon, 11/30/2026 - 09:34 Date November 30, 2026 Link /en/oca/actuarial-reports/regular-force-death-benefit-account-31-march-2025",
+      "regulatorCode": "OSFI",
+      "regulatorName": "Office of the Superintendent of Financial Institutions",
+      "region": "Americas",
+      "publicationDate": "2026-11-30T14:34:07Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.osfi-bsif.gc.ca/en/regular-force-death-benefit-account-31-march-2025",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "C6E4B5C8-F6EF-5D1E-81A3-BB502DEF98D5",
+      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "summary": "European Central Bank published: Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-11-30T14:30:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "E1060E16-66CD-5338-9BE7-34568AF7A9A9",
+      "title": "Trading Book Capital: Basel 3 Implementation and Latest Industry Trends: Panayiotis Dionysopoulos Remarks",
+      "summary": "Trading Book Capital: Basel 3 Implementation and Latest Industry Trends November 30, 2026 Introduction and... Read more Trading Book Capital: Basel 3 Implementation and Latest Industry Trends: Panayiotis Dionysopoulos Remarks",
+      "regulatorCode": "ISDA",
+      "regulatorName": "International Swaps and Derivatives Association",
+      "region": "International Bodies",
+      "publicationDate": "2026-11-30T13:56:40Z",
+      "documentType": "Publication",
+      "impactScore": 4.1,
+      "url": "https://www.isda.org/2026/11/30/trading-book-capital-basel-3-implementation-and-latest-industry-trends-panayiotis-dionysopoulos-remarks/",
+      "tags": [
+        "Capital Requirements"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "917324F6-C2A2-55A2-9EA9-A286C26A962F",
+      "title": "Updated OTC Derivatives Compliance Calendar",
+      "summary": "ISDA has updated its global calendar of compliance deadlines and regulatory dates for the over-the-counter... Read more Updated OTC Derivatives Compliance Calendar",
+      "regulatorCode": "ISDA",
+      "regulatorName": "International Swaps and Derivatives Association",
+      "region": "International Bodies",
+      "publicationDate": "2026-11-30T12:10:55Z",
+      "documentType": "Publication",
+      "impactScore": 6.2,
+      "url": "https://www.isda.org/2026/11/30/updated-otc-derivatives-compliance-calendar-94/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "1B1D77B3-AF5D-5F13-97CC-8C1CC9CB7D52",
+      "title": "Bank Sepah International Plc intention to enter administration",
+      "summary": "We note Bank Sepah's intention to petition the court to enter administration. We note further the statement from the Bank of England and Prudential Regulation Authority (PRA) that they are minded not to object.Following the application of UN sanctions on 28 September 2025, UK sanctions were reintroduced for Sepah on 1 October 2025.Sepah remains authorised by the PRA and the FCA.The Bank of England published further information in its statement.",
+      "regulatorCode": "FCA",
+      "regulatorName": "Financial Conduct Authority",
+      "region": "Europe",
+      "publicationDate": "2026-11-30T10:34:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.fca.org.uk/news/statements/bank-sepah-international-plc-intention-enter-administration",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "704FA8A5-9C8C-5040-A4DB-0462FF8907ED",
+      "title": "Piero Cipollone: Interview with The Asian Banker",
+      "summary": "European Central Bank published: Piero Cipollone: Interview with The Asian Banker",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-11-30T10:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "9EA21CC2-8F8C-5C3C-83AA-FFE6B8C3D620",
+      "title": "OTC Derivatives Market Reforms: Implementation progress in 2026",
+      "summary": "Final implementation progress report on over-the-counter (OTC) derivatives market reforms finds that frameworks are largely in place across member jurisdictions, with limited gaps remaining.",
+      "regulatorCode": "FSB",
+      "regulatorName": "Financial Stability Board",
+      "region": "International Bodies",
+      "publicationDate": "2026-11-30T09:37:38Z",
+      "documentType": "Publication",
+      "impactScore": 6.2,
+      "url": "https://www.fsb.org/2026/11/otc-derivatives-market-reforms-implementation-progress-in-2026/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "A5BF8296-24A9-5115-9939-CBDA9EC4F04B",
+      "title": "Bank of England statement: Bank Sepah International Plc",
+      "summary": "Statement from the Bank of England on Bank Sepah International Plc",
+      "regulatorCode": "BOE",
+      "regulatorName": "Bank of England / PRA",
+      "region": "Europe",
+      "publicationDate": "2026-11-30T09:30:00Z",
+      "documentType": "Statement",
+      "impactScore": 3.0,
+      "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "6B9DC3EA-49B7-57A2-8828-20541CAFBD42",
+      "title": "New speech by Elisa Ng: Speech at 2026 APIC Pension and Social Security Funds Summit",
+      "summary": "Securities and Futures Commission published: New speech by Elisa Ng: Speech at 2026 APIC Pension and Social Security Funds Summit",
+      "regulatorCode": "SFC",
+      "regulatorName": "Securities and Futures Commission",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-11-30T08:29:49Z",
+      "documentType": "Speech",
+      "impactScore": 1.5,
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR201",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "3D60E0A9-E7F7-51D9-8755-A0366E8DD1FD",
+      "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (October-December 2026)(Schedule Updates)",
+      "summary": "Bank of Japan published: Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (October-December 2026)(Schedule Updates)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-11-30T08:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
     {
       "id": "9A09EA4A-4CF7-552D-A176-7900332D5E86",
       "title": "Payment and Settlement Statistics (Oct.)",
@@ -15,74 +461,6 @@
       "url": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf",
       "tags": [
         "Market Conduct"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "47E6C3DF-A1F2-50FA-BB68-2946D1D7C051",
-      "title": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
-      "summary": "Bank of Japan published: Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
-      "regulatorCode": "BOJ",
-      "regulatorName": "Bank of Japan",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-11-30T01:05:00Z",
-      "documentType": "Speech",
-      "impactScore": 1.5,
-      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "6BF6E02E-DDE3-5CCB-9EE4-1AE536BCE350",
-      "title": "Monthly Authorised Deposit-taking Institution Statistics",
-      "summary": "Breadcrumb Home Statistical Publication Monthly Authorised Deposit-taking Institution Statistics Banking Published 30 November 2026 Print On this page On this page The Monthly Authorised Deposit-taking Institution Statistics (MADIS) publication provides selected information on the banking business of individual banks within the domestic market. Monthly authorised deposit-taking institution statistics October 2026 XLSX 329.89 KB ‧ 30 November 2026 Monthly authorised deposit-taking institution statistics back-series March 2019 - October 2026 XLSX 2.62 MB ‧ 30 November 2026 Monthly authorised deposit-taking institution statistics glossary PDF 72.36 KB ‧ 29 January 2021 Next release 4 January 2027 (November 2026 edition) Historical data Balance sheet data prior to July 2019 were published in the Monthly Banking Statistics Monthly banking statistics June 2019 back series XLSX 25.17 MB ‧ 8 Sep",
-      "regulatorCode": "APRA",
-      "regulatorName": "Australian Prudential Regulation Authority",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-11-29T23:00:00Z",
-      "documentType": "Report",
-      "impactScore": 5.0,
-      "url": "https://www.apra.gov.au/news-and-publications/monthly-authorised-deposit-taking-institution-statistics",
-      "tags": [
-        "Trade Reporting"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "428832B8-B069-58E5-B04B-3026A0A6ADDA",
-      "title": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
-      "summary": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
-      "regulatorCode": "SEBI",
-      "regulatorName": "Securities and Exchange Board of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-11-29T01:31:45Z",
-      "documentType": "Publication",
-      "impactScore": 5.0,
-      "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html",
-      "tags": [
-        "Trading Venues"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "0F03AC7B-CBA6-57C1-9BFD-5E3AD4CACB6F",
-      "title": "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market Infrastructure Institutions (MIIs)",
-      "summary": "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market Infrastructure Institutions (MIIs)",
-      "regulatorCode": "SEBI",
-      "regulatorName": "Securities and Exchange Board of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-11-29T01:31:45Z",
-      "documentType": "Consultation Paper",
-      "impactScore": 6.0,
-      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/clarification-on-certain-media-reports-regarding-consultation-paper-on-strengthening-the-governance-of-market-infrastructure-institutions-miis-_105978.html",
-      "tags": [
-        "Trade Reporting"
       ],
       "fullText": null,
       "deadline": null
