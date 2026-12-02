@@ -1,0 +1,675 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T16:21:15Z",
+  "publications": [
+    {
+      "id": "5A6C94F6-3555-57E5-A240-1E22B38D50E8",
+      "title": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
+      "summary": "Reserve Bank of India had framed a scheme effective April 1, 1999, requiring banks and notified All India Financial Institutions to report details of wilful defaulters. Representations have been received from banks highlighting the operational challenges in reviewing a large number of loan accounts for wilful default under the current instructions. Accordingly, a review of the extant directions on Treatment of Wilful Defaulters and Large Defaulters has been undertaken. Based on the review, Reserve Bank of India has today issued the ' Draft Reserve Bank of India (Commercial Banks - Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026 ' for public comments. 2. The extant threshold of &#8377;25 lakh for classification of a borrower as wilful defaulter has remained unchanged since 1999. Further, data indicates that wilful defaulters with outstanding amounts below &#8377;50 l",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-02T19:55:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "0B45C7BD-22A9-5212-AACD-24B093853857",
+      "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 03, 2026",
+      "summary": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Thursday, December 03, 2026, as under: Sl. No. Notified Amount (&#8377; crore) Tenor (day) Window Timing Date of Reversal 1 1,00,000 1 09:30 AM to 10:00 AM December 04, 2026 (Friday) 2. The operational guidelines for the auction will be same as given in Reserve Bank's Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1628",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-02T19:05:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64106",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "2BF55357-C047-5ED7-8ADF-7EF79CCBC089",
+      "title": "RBI releases Annual Report of Ombudsman Scheme, 2025-26",
+      "summary": "The Reserve Bank of India released the Annual Report of the Ombudsman Scheme for the period April 1, 2025 to March 31, 2026 . The Annual Report covers the activities under the RB-IOS, 2021 as well as major developments during the year in consumer education and protection and the way forward. This year's report is accompanied by a supplement covering the findings of a &lsquo;Study on Complaint Typologies' carried out by the Consumer Education and Protection Department of Reserve Bank of India. (Brij Raj) Chief General Manager Press Release: 2026-2027/1626",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-02T17:05:00Z",
+      "documentType": "Report",
+      "impactScore": 5.0,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "E3B3F819-0716-5C82-86F1-C60939CCA934",
+      "title": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+      "summary": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+      "regulatorCode": "SEBI",
+      "regulatorName": "Securities and Exchange Board of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-02T16:21:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "D82C0BD6-CB6B-5D32-920E-A2F5322A6123",
+      "title": "Philip R. Lane: Interview with Die Zeit",
+      "summary": "European Central Bank published: Philip R. Lane: Interview with Die Zeit",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-12-02T16:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "30C0C767-26F0-5F69-819B-9F80DC863920",
+      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+      "summary": "European Central Bank published: Philip R. Lane: The euro yield curve: 2026 versus 2019",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-12-02T15:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "772D4D19-2984-57AE-84CF-092241391DF4",
+      "title": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
+      "summary": "Tenor 1-day Notified Amount (in &#8377; crore) 50,000 Total amount of bids received (in &#8377; crore) 19,300 Amount allotted (in &#8377; crore) 19,300 Cut off Rate (%) 5.51 Weighted Average Rate (%) 5.51 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1622",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-02T11:30:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64100",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "C637F38A-E8B0-5180-958E-9961685BCFC5",
+      "title": "ISDA Responds to CPMI-IOSCO Consultation on Cyber Resilience Toolkit",
+      "summary": "On December 1, ISDA responded to a consultation from the Committee on Payments and Market... Read more ISDA Responds to CPMI-IOSCO Consultation on Cyber Resilience Toolkit",
+      "regulatorCode": "ISDA",
+      "regulatorName": "International Swaps and Derivatives Association",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-02T11:03:40Z",
+      "documentType": "Consultation Paper",
+      "impactScore": 6.5,
+      "url": "https://www.isda.org/2026/12/02/isda-responds-to-cpmi-iosco-consultation-on-cyber-resilience-toolkit/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "A319D87B-EB58-5B66-8B0C-4A73EA0275BB",
+      "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
+      "summary": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a second Variable Rate Repo (VRR) auction on Wednesday, December 02, 2026, as under: Sl. No. Notified Amount (&#8377; crore) Tenor (day) Window Timing Date of Reversal 1 50,000 1 10:45 AM to 11:15 AM December 03, 2026 (Thursday) 2. The operational guidelines for the auction will be same as given in Reserve Bank's Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1621",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-02T10:35:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64099",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "611464AA-3107-5DA2-84E8-92E4EC040D06",
+      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
+      "summary": "Tenor 1-day Notified Amount (in &#8377; crore) 1,00,000 Total amount of bids received (in &#8377; crore) 1,39,279 Amount allotted (in &#8377; crore) 1,00,004 Cut off Rate (%) 5.53 Weighted Average Rate (%) 5.56 Partial Allotment Percentage of bids received at cut off rate (%) 95.46 Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1620",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-02T10:30:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64098",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "17D6C47F-03E5-58A5-99A2-2C62595E3BA9",
+      "title": "MUFG Bank Adopts ISDA’s Digital Regulatory Reporting Solution",
+      "summary": "ISDA has announced that MUFG Bank has adopted ISDA’s Digital Regulatory Reporting (DRR) solution, becoming... Read more MUFG Bank Adopts ISDA’s Digital Regulatory Reporting Solution",
+      "regulatorCode": "ISDA",
+      "regulatorName": "International Swaps and Derivatives Association",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-02T10:05:18Z",
+      "documentType": "Report",
+      "impactScore": 5.5,
+      "url": "https://www.isda.org/2026/12/02/mufg-bank-adopts-isdas-digital-regulatory-reporting-solution/",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "5BB82584-CAC4-547D-8AE9-31E95EF6F0D3",
+      "title": "Rapid growth exposes weaknesses and significant poor practices in the claims management market",
+      "summary": "A rapid expansion of claims management activity since 2024, fuelled by significantly increased sums of funding and online marketing, has exposed weaknesses in the market. These weaknesses have been exploited through widespread poor practice, undermining effective competition and the integrity of the market, an interim review by the FCA has found.Motor finance claims firms had, on average, funding facilities 59 times their annual revenue, creating strong incentives to pursue high volumes of claims to generate returns. Complex funding chains, including arrangements involving offshore entities, can obscure where money comes from, who ultimately controls firms and how risks are shared. This increases concerns about financial resilience, conflicts of interest and suspected financial crime, including money laundering.Some firms are spending significant sums attracting customers, with excessive",
+      "regulatorCode": "FCA",
+      "regulatorName": "Financial Conduct Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-02T10:01:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
+      "tags": [
+        "Trade Reporting",
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "4CD931DB-BE85-5BB1-B2C7-B8D5586A80EE",
+      "title": "Simpler rules set to give firms freedom to help people make decisions about their financial lives",
+      "summary": "Updated rules and guidance set out today by the FCA will give firms confidence to offer more help to hundreds of thousands of people. The changes are designed to make it easier for firms to offer limited scope advice on the specific decisions consumers need help with, such as investing savings or making pension choices and to develop more tiered ongoing advice services that meet different consumer needs. Advice must still be suitable, clearly explained and in customers' interests.Simon Walls, executive director of markets at the FCA, said:'These reforms will help people get more support to navigate their financial lives and make informed decisions about their money.'We are giving firms the space to offer new types of support that fits people’s needs in modern life while keeping strong consumer protections in place.'Alongside targeted support, these changes aim to help firms bring new for",
+      "regulatorCode": "FCA",
+      "regulatorName": "Financial Conduct Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-02T09:36:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.fca.org.uk/news/press-releases/simpler-rules-set-give-firms-freedom-help-people-make-decisions-about-their-financial-lives",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "9B7874ED-4DC7-5045-A588-D2AF72405AFB",
+      "title": "ECB publishes new digital euro progress report",
+      "summary": "European Central Bank published: ECB publishes new digital euro progress report",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-12-02T09:00:00Z",
+      "documentType": "Report",
+      "impactScore": 5.0,
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "DD7ABB79-ECE7-5393-A9B8-02B0D386AAEB",
+      "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+      "summary": "European Central Bank published: Christine Lagarde: Why financial literacy matters for Europe’s future",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-12-02T08:40:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "EBC3015D-175E-5E3E-A908-D57BA81FB2F4",
+      "title": "Ready for crisis: Are we the cranes of today? Turning resolution frameworks into effective action",
+      "summary": "Dominique Laboureix, Chair of the FSB Resolution Steering Group, outlines what crisis preparedness means and the role of the FSB in turning resolution frameworks into effective action.",
+      "regulatorCode": "FSB",
+      "regulatorName": "Financial Stability Board",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-02T08:30:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.5,
+      "url": "https://www.fsb.org/2026/12/ready-for-crisis-are-we-the-cranes-of-today-turning-resolution-frameworks-into-effective-action/",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "B2DE4BF7-8344-50D2-8023-C9C6696C4301",
+      "title": "FINMA Risk Monitor 2026: growing interlinkages between financial and non-financial risks call for strong governance and integrated risk management",
+      "summary": "At the press conference marking the publication of the 2026 Risk Monitor, FINMA outlined eight principle risks facing the Swiss financial sector: real estate and mortgages; other credit risks; liquidity and funding; money laundering and terrorist financing; sanctions; outsourcing to service providers; cyber attacks; and information and communications technology. FINMA expects three of these risks – other credit risks, cyber attacks and sanctions – to continue to rise over the next three years. Furthermore, these risks can mutually reinforce each another and affect several institutions at the same time. FINMA therefore places particular emphasis on corporate governance and risk management. A dedicated section examines the new generation of AI systems and the rising levels of debt used to finance AI infrastructure.",
+      "regulatorCode": "FINMA",
+      "regulatorName": "Swiss Financial Market Supervisory Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-02T08:29:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.finma.ch/en/news/2026/12/20261202-mm-risikomonitor/",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "D1B9AE1F-2D07-5642-950D-817D2CFAFFEB",
+      "title": "Artificial intelligence, cyber threats and mortgages: the risks under FINMA’s microscope",
+      "summary": "Swiss Financial Market Supervisory Authority published: Artificial intelligence, cyber threats and mortgages: the risks under FINMA’s microscope",
+      "regulatorCode": "FINMA",
+      "regulatorName": "Swiss Financial Market Supervisory Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-02T08:28:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.finma.ch/en/documentation/finma-publications/addresses-and-specialist-articles/referate-folder/20261202-rede-marianne-bourgoz-mk-rm26/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "AB34E1CB-3F3D-53CE-A7BA-24BEBFD4093A",
+      "title": "FINMA Risk Monitor 2026 – a changing risk landscape",
+      "summary": "Swiss Financial Market Supervisory Authority published: FINMA Risk Monitor 2026 – a changing risk landscape",
+      "regulatorCode": "FINMA",
+      "regulatorName": "Swiss Financial Market Supervisory Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-02T08:28:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.finma.ch/en/documentation/finma-publications/addresses-and-specialist-articles/referate-folder/20261202-rede-stefan-walter-mk-rm26/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "89ED593E-3E7C-5D12-9F8C-1FE8573B2CFC",
+      "title": "Japanese Government Bonds Held by the Bank of Japan",
+      "summary": "Bank of Japan published: Japanese Government Bonds Held by the Bank of Japan",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-02T08:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "C2797D16-07E8-5A2E-88E2-CC506ED19178",
+      "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
+      "summary": "Bank of Japan published: Collateral Accepted by the Bank of Japan (End of Nov.)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-02T08:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+      "tags": [
+        "Margin"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "D4E0DF02-AC18-5417-AB12-246C9B2FFB08",
+      "title": "Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism Webinar Materials",
+      "summary": "Securities and Futures Commission published: Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism Webinar Materials",
+      "regulatorCode": "SFC",
+      "regulatorName": "Securities and Futures Commission",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-02T07:41:15Z",
+      "documentType": "Guidance",
+      "impactScore": 4.0,
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC81",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "1B07C582-98F0-50EA-9BB2-958397F003B5",
+      "title": "HKMA, SFC, IA and MPFA urge public to guard against scams and frauds following data breaches",
+      "summary": "Securities and Futures Commission published: HKMA, SFC, IA and MPFA urge public to guard against scams and frauds following data breaches",
+      "regulatorCode": "SFC",
+      "regulatorName": "Securities and Futures Commission",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-02T06:01:38Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR203",
+      "tags": [
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "196F80DF-540A-5825-B9C9-63F2CA2EBB13",
+      "title": "Bank of Japan Accounts (November 30)",
+      "summary": "Bank of Japan published: Bank of Japan Accounts (November 30)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-02T01:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "5545B0A1-3D26-5AB0-A49A-972C2121DB10",
+      "title": "Monetary policy in a world of high debt: the role of the central bank’s balance sheet",
+      "summary": "Public debt is large across countries, and a sizable part of it is held by leveraged financial intermediaries. Its default risk is low, but its duration risk tightens intermediaries’ leverage constraints.",
+      "regulatorCode": "BIS",
+      "regulatorName": "Bank for International Settlements (BCBS / CPMI / IOSCO joint output)",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-02T00:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.5,
+      "url": "https://www.bis.org/publications/working-paper-1403-monetary-policy-world-high-debt-role-central-banks-balance-sheet",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "5BB66853-988B-5891-9855-D33606AEC21C",
+      "title": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
+      "summary": "Bank of Japan published: Average Contract Interest Rates on Loans and Discounts (Oct.)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-01T23:50:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "7732FC29-6CAD-5A26-8593-98A3E8B95528",
+      "title": "Monetary Base (Nov.)",
+      "summary": "Bank of Japan published: Monetary Base (Nov.)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-01T23:50:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "ACBF7A61-ABCA-5BFE-BB66-06F3F7F02B67",
+      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+      "summary": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
+      "regulatorCode": "SEC",
+      "regulatorName": "Securities and Exchange Commission",
+      "region": "Americas",
+      "publicationDate": "2026-12-01T21:00:52Z",
+      "documentType": "Report",
+      "impactScore": 6.1,
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+      "tags": [
+        "Trade Reporting",
+        "Trading Venues",
+        "Capital Requirements",
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "8BCB6977-50C6-5BFB-80FF-4F208531AEBF",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
+      "regulatorCode": "FRB",
+      "regulatorName": "Federal Reserve Board",
+      "region": "Americas",
+      "publicationDate": "2026-12-01T21:00:00Z",
+      "documentType": "Final Rule",
+      "impactScore": 5.5,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "084EBF12-589C-5C09-A2E4-BBA70B7A19C5",
+      "title": "The danger of waiting for certainty",
+      "summary": "Speech by Nikhil Rathi, FCA chief executive at the Defence Investment Summit. In March 1939, Sir John Anderson, the Scottish civil servant and MP dubbed the 'Home Front Prime Minister', addressed Parliament.He issued a stark warning: across industry, defence precautions were being implemented too slowly.Because businesses were waiting to be told their responsibilities by government.No one in Britain was certain when or if an attack would come.Nevertheless, Anderson said: 'I am most anxious that no time should be lost in pressing forward with our preparations'.Four months later, his office posted the 'Civil Defence' pamphlet through the letterbox of every British business and household.In it, his message was more urgent:'No one can tell when or how an attack might begin, but the period of warning might be very short. There would be no time then to begin to think what you ought to do.'Almo",
+      "regulatorCode": "FCA",
+      "regulatorName": "Financial Conduct Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-01T17:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.fca.org.uk/news/speeches/danger-waiting-certainty",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "DCB981A4-D854-54EC-BB38-E873FA77F18A",
+      "title": "M.R. Ratcliffe Consultants Limited enters administration",
+      "summary": "On 23 November 2026, M.R. Ratcliffe Consultants Limited entered administration. Lloyd Hinton and Kelly Knight of Insolve Plus were appointed joint administrators. The joint administrators are responsible for managing the affairs of the firm during the administration process. They are officers of the court and need to comply with all insolvency law.The firm is authorised by the FCA to undertake insurance distribution and credit brokerage activities.On 5 October 2026, the firm agreed to a Voluntary Requirement which restricted the activities it can carry out.Below we set out for customers:How to contact the joint administrators.Information about the administration.What to do if you are concerned about your insurance policy.What to do if you have a complaint with the firm.How to protect yourself from fraudsters claiming to act on behalf of the firm, the joint administrators or the FCA.",
+      "regulatorCode": "FCA",
+      "regulatorName": "Financial Conduct Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-01T15:38:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.fca.org.uk/news/news-stories/mr-ratcliffe-consultants-limited-enters-administration",
+      "tags": [
+        "Trade Reporting",
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "D1F2096B-D171-5B48-95F0-A20125A2D97E",
+      "title": "CFTC Announces 24/7 Trading Roundtable Participants",
+      "summary": "Commodity Futures Trading Commission published: CFTC Announces 24/7 Trading Roundtable Participants",
+      "regulatorCode": "CFTC",
+      "regulatorName": "Commodity Futures Trading Commission",
+      "region": "Americas",
+      "publicationDate": "2026-12-01T15:32:00Z",
+      "documentType": "Statement",
+      "impactScore": 3.0,
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9332-26",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "079380A1-D867-5086-89D9-60353AB531C9",
+      "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+      "summary": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
+      "regulatorCode": "BOE",
+      "regulatorName": "Bank of England / PRA",
+      "region": "Europe",
+      "publicationDate": "2026-12-01T13:17:16Z",
+      "documentType": "Report",
+      "impactScore": 3.5,
+      "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "FAB9DFFB-B588-5ABE-BD65-BDD63BAD839E",
+      "title": "ISDA, SIFMA and FIA Respond to GENIUS Act NPR",
+      "summary": "On November 30, ISDA, FIA and the Securities Industry and Financial Markets Association submitted a... Read more ISDA, SIFMA and FIA Respond to GENIUS Act NPR",
+      "regulatorCode": "ISDA",
+      "regulatorName": "International Swaps and Derivatives Association",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-01T12:02:03Z",
+      "documentType": "Publication",
+      "impactScore": 5.0,
+      "url": "https://www.isda.org/2026/12/01/isda-sifma-and-fia-respond-to-genius-act-npr/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "D81F3446-5BC6-5453-9EFD-28DD41582F9D",
+      "title": "ISDA Letter on the IASB’s RMA Exposure Draft",
+      "summary": "On November 27, ISDA submitted a letter in response to the International Accounting Standards Board’s... Read more ISDA Letter on the IASB's RMA Exposure Draft",
+      "regulatorCode": "ISDA",
+      "regulatorName": "International Swaps and Derivatives Association",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-01T11:59:04Z",
+      "documentType": "Publication",
+      "impactScore": 5.0,
+      "url": "https://www.isda.org/2026/12/01/isda-letter-on-the-iasbs-rma-exposure-draft/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "138510A0-DC06-5BE8-A07A-8FCFCBD61189",
+      "title": "ISDA Survey on IASB’s RMA Proposals",
+      "summary": "ISDA has published a survey that provides strong evidence for its response on the International... Read more ISDA Survey on IASB’s RMA Proposals",
+      "regulatorCode": "ISDA",
+      "regulatorName": "International Swaps and Derivatives Association",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-01T11:52:04Z",
+      "documentType": "Proposed Rule",
+      "impactScore": 6.7,
+      "url": "https://www.isda.org/2026/12/01/isda-survey-on-iasbs-rma-proposals/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "F8C5DC39-5212-5623-A2F3-0DA70317DFDE",
+      "title": "New speech by Elisa Ng: Speech at AFA Executive Seminar",
+      "summary": "Securities and Futures Commission published: New speech by Elisa Ng: Speech at AFA Executive Seminar",
+      "regulatorCode": "SFC",
+      "regulatorName": "Securities and Futures Commission",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-01T09:50:20Z",
+      "documentType": "Speech",
+      "impactScore": 1.5,
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR202",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "72984D82-FAFA-5E6C-8FA1-7CCF70CA56CD",
+      "title": "ESMA and national authorities to examine the use of AI in investment services",
+      "summary": "ESMA and national authorities to examine the use of AI in investment services 01 December 2026 Investor protection The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, will launch a Common Supervisory Action (CSA) with national competent authorities (NCAs) to examine how firms use artificial intelligence (AI) and other innovative technologies when providing investment services. The exercise will look at how firms use these technologies, manage potential risks for investors, and ensure compliance with MiFID II requirements, including through appropriate governance, controls, and safeguards. It will also help ESMA and NCAs better understand the use of AI in investment services across the EU and identify emerging supervisory challenges. The CSA will focus on three areas: Use of AI in investment services. How chatbots and virtual assistan",
+      "regulatorCode": "ESMA",
+      "regulatorName": "European Securities and Markets Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-01T09:31:02Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "AA5CA8A3-D64E-5CC8-A6E5-8A20AEF820A5",
+      "title": "Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents",
+      "summary": "Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents 30 November 2026 Board of Appeal Joint Committee The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA – the ESAs) has dismissed an appeal brought by Insurance Joint-Stock Company DallBogg: Life and Health AD (DallBogg) against the European Insurance and Occupational Pensions Authority (EIOPA). The appeal concerned EIOPA’s decision on a request for public access to documents under Regulation (EC) No 1049/2001. The request related to documents exchanged between national supervisory authorities through a cooperation platform established by EIOPA, as well as related documents held by EIOPA. EIOPA had refused public access to a number of the requested documents, while granting full or partial access to others. The Board of Appeal concluded that EIOPA’s d",
+      "regulatorCode": "ESMA",
+      "regulatorName": "European Securities and Markets Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-01T09:31:02Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa",
+      "tags": [
+        "Trade Reporting",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    }
+  ]
+}
