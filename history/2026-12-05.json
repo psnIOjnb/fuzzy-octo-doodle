@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T02:37:13Z",
+  "publications": [
+    {
+      "id": "07C6C2A5-7B94-5771-9C60-DD799301B05B",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "summary": "Federal Reserve Board announces approval of application by First Bancorp",
+      "regulatorCode": "FRB",
+      "regulatorName": "Federal Reserve Board",
+      "region": "Americas",
+      "publicationDate": "2026-12-04T21:30:00Z",
+      "documentType": "Statement",
+      "impactScore": 3.0,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "0C34524C-3AF8-521C-8507-FC7EFD00B386",
+      "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
+      "summary": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 07, 2026, as under: Sl. No. Notified Amount (&#8377; crore) Tenor (day) Window Timing Date of Reversal 1 75,000 1 09:30 AM to 10:00 AM December 08, 2026 (Tuesday) 2. The operational guidelines for the auction will be same as given in Reserve Bank's Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1651",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-04T19:05:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "59053B2B-EA11-571C-B789-14E30D0899CC",
+      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+      "summary": "1. Reserve Bank of India - Liabilities and Assets* (&#8377; Crore) Item 2025 2026 Variation Nov. 28 Nov. 20 Nov. 27 Week Year 1 2 3 4 5 4 Loans and Advances 4.1 Central Government 0 0 0 0 0 4.2 State Governments 18966 19965 15934 -4031 -3032 * Data are provisional; difference, if any, is due to rounding off. 2. Foreign Exchange Reserves* Item As on November 27, 2026 Variation over Week End-March 2026 Year &#8377; Cr. US$ Mn. &#8377; Cr. US$ Mn. &#8377; Cr. US$ Mn. &#8377; Cr. US$ Mn. 1 2 3 4 5 6 7 8 1 Total Reserves 6503364 699390 5407 -1509 -50498 8282 365789 13162 1.1 Foreign Currency Assets # 5440145 585045 33592 1859 202778 32762 458099 28014 1.2 Gold 847956 91191 -28301 -3328 -246354 -24204 -98271 -14604 1.3 SDRs 171230 18414 179 -36 -5360 -207 4620 -214 1.4 Reserve Position in the IMF 44034 4739 -63 -4 -1562 -69 1341 -33 * Difference, if any, is due to rounding off. # Excludes (a) ",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-04T17:00:00Z",
+      "documentType": "Report",
+      "impactScore": 6.3,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64124",
+      "tags": [
+        "Margin",
+        "Trade Reporting",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "12D0A42C-5E8B-56F1-BD2E-FA79B78D9F8C",
+      "title": "CFTC Approves Final Rule Concerning Event Contracts Involving Enumerated Activities",
+      "summary": "Commodity Futures Trading Commission published: CFTC Approves Final Rule Concerning Event Contracts Involving Enumerated Activities",
+      "regulatorCode": "CFTC",
+      "regulatorName": "Commodity Futures Trading Commission",
+      "region": "Americas",
+      "publicationDate": "2026-12-04T15:07:03Z",
+      "documentType": "Final Rule",
+      "impactScore": 5.5,
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "9CC88145-A496-51F5-A7C8-991A9AF11DC5",
+      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+      "summary": "The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to settle the SEC’s charge that it failed to comply with a Nasdaq listing rule when reviewing…",
+      "regulatorCode": "SEC",
+      "regulatorName": "Securities and Exchange Commission",
+      "region": "Americas",
+      "publicationDate": "2026-12-04T13:55:00Z",
+      "documentType": "Report",
+      "impactScore": 3.5,
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "tags": [
+        "Trading Venues",
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "19FBB9BC-FC43-55E5-BB3E-20A56FC349D6",
+      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "summary": "European Central Bank published: Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-12-04T13:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "B997506C-D663-549E-9E61-C1F1007458D6",
+      "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
+      "summary": "Nathanaël Benjamin has been reappointed to the Financial Policy Committee (FPC), by the Governor, after consultation with the Chancellor.",
+      "regulatorCode": "BOE",
+      "regulatorName": "Bank of England / PRA",
+      "region": "Europe",
+      "publicationDate": "2026-12-04T12:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "7E887865-5801-5D40-B294-6BAFC80C851D",
+      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "summary": "The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial condition and the…",
+      "regulatorCode": "SEC",
+      "regulatorName": "Securities and Exchange Commission",
+      "region": "Americas",
+      "publicationDate": "2026-12-04T11:47:02Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "tags": [
+        "Trading Venues",
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "608AD6AF-01AF-56FA-86C6-EA30BEB35D06",
+      "title": "Globacap Limited enters liquidation",
+      "summary": "Globacap Limited (Globacap) entered Creditors’ Voluntary Liquidation on 3 December 2026. Paul Williams and James Sleight, of PKF Littlejohn Advisory, were appointed as joint liquidators following an application by its directors. Globacap (authorised by the FCA under Firm Reference Number: 811661) provided technology that allowed investors to buy and sell private market investments, including deals where existing investors sold their stakes to new buyers.In 2025, Globacap sold its business and assets, including its technology platform, to Apex Group. After the sale, Globacap stopped carrying out substantive regulated business and has since been winding down its affairs.",
+      "regulatorCode": "FCA",
+      "regulatorName": "Financial Conduct Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-04T10:02:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.fca.org.uk/news/news-stories/globacap-limited-enters-liquidation",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "BBE885D6-B1B6-50D2-9904-8F7B46527501",
+      "title": "SFC commences legal proceedings against former directors and senior management of Victory City International Holdings Limited over suspected false or misleading financial disclosures",
+      "summary": "Securities and Futures Commission published: SFC commences legal proceedings against former directors and senior management of Victory City International Holdings Limited over suspected false or misleading financial disclosures",
+      "regulatorCode": "SFC",
+      "regulatorName": "Securities and Futures Commission",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-04T08:15:32Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR205",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "01EE7788-A3B4-5980-9886-4ECB4F5DCDDC",
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "summary": "European Central Bank published: Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-12-04T08:15:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "1B1564CC-237B-5E12-8AF4-BB44560FFD3C",
+      "title": "Federal Council appoints new member to FINMA’s Board of Directors",
+      "summary": "The Federal Council has appointed Fabrizio Petrillo to the Board of Directors of the Swiss Financial Market Supervisory Authority FINMA. From 1 January 2027, the former CEO of AXA Switzerland will succeed Benjamin Gentsch, who is stepping down from FINMA’s Board of Directors at the end of the year.",
+      "regulatorCode": "FINMA",
+      "regulatorName": "Swiss Financial Market Supervisory Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-04T07:43:14Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.finma.ch/en/news/2026/12/20261204-mm-wechsel-vr/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "B9913B83-7579-501E-9972-8677FA3AE1F8",
+      "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+      "summary": "Bank of Japan published: (Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-04T07:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "D0B884B0-05BB-58C2-9363-A5F9D4B7B65C",
+      "title": "Circular to intermediaries SFC and HKMA joint product survey 2026",
+      "summary": "Securities and Futures Commission published: Circular to intermediaries SFC and HKMA joint product survey 2026",
+      "regulatorCode": "SFC",
+      "regulatorName": "Securities and Futures Commission",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-04T06:50:54Z",
+      "documentType": "Guidance",
+      "impactScore": 4.0,
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC83",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "6E38EE35-83FD-50CE-917B-4D4CBAA967EC",
+      "title": "New speech by Rico Leung: Speech at the 10th Anniversary Ceremony of Shenzhen-Hong Kong Stock Connect",
+      "summary": "Securities and Futures Commission published: New speech by Rico Leung: Speech at the 10th Anniversary Ceremony of Shenzhen-Hong Kong Stock Connect",
+      "regulatorCode": "SFC",
+      "regulatorName": "Securities and Futures Commission",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-04T04:20:50Z",
+      "documentType": "Speech",
+      "impactScore": 1.5,
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR204",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "528FC2DA-EC31-57AE-80A8-5186262168EC",
+      "title": "The term structure of dollar funding",
+      "summary": "Borrowing dollars through the foreign exchange (FX) swap market carries a premium over borrowing them directly in money markets — the familiar deviation from covered interest parity (CIP). We document that this premium has a term structure: it rises with the maturity of the swap on average, and the slope compresses or inverts under funding stress.",
+      "regulatorCode": "BIS",
+      "regulatorName": "Bank for International Settlements (BCBS / CPMI / IOSCO joint output)",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-04T00:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 5.5,
+      "url": "https://www.bis.org/publications/working-paper-1404-term-structure-dollar-funding",
+      "tags": [
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "F62527DE-CAFB-5AB6-B7AE-0196CFC63395",
+      "title": "AI firms’ FX borrowing",
+      "summary": "Artificial intelligence (AI) firms are rapidly expanding their foreign currency (FX) borrowing; larger firms increasingly issue bonds in several currencies; smaller firms borrow mainly through US dollar loans.",
+      "regulatorCode": "BIS",
+      "regulatorName": "Bank for International Settlements (BCBS / CPMI / IOSCO joint output)",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-04T00:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.5,
+      "url": "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "89D3DA2B-7E10-5FA7-8298-4AF9D98BAA8A",
+      "title": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
+      "summary": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
+      "regulatorCode": "SEBI",
+      "regulatorName": "Securities and Exchange Board of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-03T20:40:51Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    }
+  ]
+}
