@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T04:59:18Z",
+  "publications": [
+    {
+      "id": "7D592955-C9F0-50B1-B657-CDC1C15196A7",
+      "title": "Money Market Operations as on December 08, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,70,654.04 5.88 4.90-7.75 I. Call Money 16,917.72 5.97 4.90-6.10 II. Triparty Repo 5,60,266.95 5.85 5.50-6.00 III. Market Repo 1,84,764.92 5.95 5.00-6.08 IV. Repo in Corporate Bond 8,704.45 6.22 5.17-7.75 B. Term Segment I. Notice Money ** 208.00 5.95 5.65-6.01 II. Term Money @@ 433.00 - 5.95-6.85 III. Triparty Repo 4,258.00 5.88 5.75-6.20 IV. Market Repo 1,817.70 6.00 5.95-6.20 V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation Tue, 08/12/20",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-09T09:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 5.9,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64152",
+      "tags": [
+        "Margin",
+        "Clearing Obligation",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "454561F2-7291-5A5A-9239-E4538690B3F5",
+      "title": "Trends in the Money Market in Japan",
+      "summary": "Bank of Japan published: Trends in the Money Market in Japan",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-09T04:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/paym/market/market2612.htm",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "CBE68F30-4132-53BD-9C4E-5954F2895641",
+      "title": "Review of Payments System Regulation – Issues Prioritisation Paper",
+      "summary": "The RBA has today set out its priorities for the Review of Payments System Regulation. This follows a public consultation process that commenced with the release of an Issues Paper in June 2026.",
+      "regulatorCode": "RBA",
+      "regulatorName": "Reserve Bank of Australia",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-09T01:30:00Z",
+      "documentType": "Report",
+      "impactScore": 3.5,
+      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-34.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "5ABB6437-CC5A-5FA8-8C4D-D8AC7BD187CB",
+      "title": "Quarterly Superannuation Product Statistics",
+      "summary": "Breadcrumb Home Statistical Publication Quarterly Superannuation Product Statistics Superannuation Published 9 December 2026 Print On this page On this page APRA publishes statistics on the superannuation products on a quarterly basis. The Quarterly Superannuation Product Statistics (QSPS) leverages new reporting standards implemented in Phase 1 of the Superannuation Data Transformation project to increase the transparency of the superannuation industry. The QSPS publication lists all superannuation products offered by each APRA-regulated superannuation fund and the investment menus and investment options available through these products. The publication also contains granular information on fees and costs, investment performance, investment strategy and asset allocation for a range of products and investment options. To promote ease of data usage the QSPS is split into three files: Quar",
+      "regulatorCode": "APRA",
+      "regulatorName": "Australian Prudential Regulation Authority",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-09T00:00:00Z",
+      "documentType": "Report",
+      "impactScore": 5.0,
+      "url": "https://www.apra.gov.au/news-and-publications/quarterly-superannuation-product-statistics",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "F65D0FC8-43A1-5F35-A17F-3CE9DB13B14D",
+      "title": "Money Stock (Nov.)",
+      "summary": "Bank of Japan published: Money Stock (Nov.)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-08T23:50:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "AC0DB44A-97AA-5952-AB18-616AF00A8F24",
+      "title": "Quarterly Fund-Level Statistics",
+      "summary": "Breadcrumb Home Statistical Publication Quarterly Fund-Level Statistics Superannuation Published 9 December 2026 Print On this page On this page APRA publishes statistics on superannuation funds on a quarterly basis. In June 2024 APRA released the inaugural quarterly fund-level statistics. The third in a suite of new publications which leverage new reporting standards implemented in Phase 1 of the Superannuation Data Transformation project to increase transparency in the superannuation industry. The quarterly fund-level statistics contains detailed member demographic information and total fund investments by asset sector types for each APRA regulated superannuation funds with more than six members. APRA intends to expand on the quarterly fund-level statistics to include information on derivatives held by each superannuation fund. Quarterly Superannuation Fund Statistics September 2026 XL",
+      "regulatorCode": "APRA",
+      "regulatorName": "Australian Prudential Regulation Authority",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-08T23:00:00Z",
+      "documentType": "Report",
+      "impactScore": 5.5,
+      "url": "https://www.apra.gov.au/news-and-publications/quarterly-fund-level-statistics",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "3A32DE04-A0B7-5BA9-ACA5-B1B29D6B9924",
+      "title": "Quarterly Superannuation Industry publication",
+      "summary": "Breadcrumb Home Statistical Publication Quarterly Superannuation Industry publication Superannuation Published 9 December 2026 Print On this page On this page The Quarterly Superannuation Industry Publication (QSIP) contains data on superannuation products, investment options, member demographics and investments. September 2026 Statistics Quarterly Superannuation Industry Publication - September 2026 XLSX 385.13 KB ‧ 9 December 2026 Key Metrics Dataset - Membership - September 2026 CSV 7.02 MB ‧ 9 December 2026 Key Metrics Dataset - Industry Composition - September 2026 CSV 1.93 MB ‧ 9 December 2026 Key Metrics Dataset - Asset Allocation - September 2026 CSV 1.65 MB ‧ 9 December 2026 The database presents the statistics in a database format for each of the topic areas of this publication (Product composition, Membership and investments). Database versions of this publication contain addi",
+      "regulatorCode": "APRA",
+      "regulatorName": "Australian Prudential Regulation Authority",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-08T23:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.apra.gov.au/news-and-publications/quarterly-superannuation-industry-publication",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "5C892848-F5D2-5885-AEFE-4FD0BD2C44BE",
+      "title": "Superintendent Peter Routledge delivered remarks at the C.D. Howe Institute on OSFI's evolving approach to risk appetite",
+      "summary": "Superintendent Peter Routledge delivered remarks at the C.D. Howe Institute on OSFI&#039;s evolving approach to risk appetite Lily.Szeto@osfi-bsif.gc.ca Tue, 12/08/2026 - 12:35 Date December 8, 2026 Link /en/news/superintendent-peter-routledge-delivered-remarks-cd-howe-institute-osf…",
+      "regulatorCode": "OSFI",
+      "regulatorName": "Office of the Superintendent of Financial Institutions",
+      "region": "Americas",
+      "publicationDate": "2026-12-08T17:35:43Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.osfi-bsif.gc.ca/en/superintendent-peter-routledge-delivered-remarks-cd-howe-institute-osfis-evolving-approach-risk",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "E293BB2B-0AE9-568A-89DF-6D9B16E18C50",
+      "title": "OSFI publishes Risk Appetite Statement supporting calculated risk taking and financial resilience",
+      "summary": "OSFI publishes Risk Appetite Statement supporting calculated risk taking and financial resilience Pauline.Semaan@osfi-bsif.gc.ca Tue, 12/08/2026 - 11:31 Date December 8, 2026 Link /en/news/osfi-publishes-risk-appetite-statement-supporting-calculated-risk-taki…",
+      "regulatorCode": "OSFI",
+      "regulatorName": "Office of the Superintendent of Financial Institutions",
+      "region": "Americas",
+      "publicationDate": "2026-12-08T16:31:10Z",
+      "documentType": "Statement",
+      "impactScore": 3.0,
+      "url": "https://www.osfi-bsif.gc.ca/en/osfi-publishes-risk-appetite-statement-supporting-calculated-risk-taking-financial-resilience",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "A5FA303E-1C70-5104-AE61-548361C723B6",
+      "title": "Competitive Prudential Initiative",
+      "summary": "Competitive Prudential Initiative Pauline.Semaan@osfi-bsif.gc.ca Tue, 12/08/2026 - 11:28 Date December 8, 2026 Link /en/about-osfi/competitive-prudential-initiative-0",
+      "regulatorCode": "OSFI",
+      "regulatorName": "Office of the Superintendent of Financial Institutions",
+      "region": "Americas",
+      "publicationDate": "2026-12-08T16:28:55Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.osfi-bsif.gc.ca/en/competitive-prudential-initiative",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "545C3EF9-D4AB-5AC2-BEC3-D7E88A783C7A",
+      "title": "ISDA In Review – November 2026",
+      "summary": "A compendium of links to new documents, research papers, press releases and comment letters published... Read more ISDA In Review – November 2026",
+      "regulatorCode": "ISDA",
+      "regulatorName": "International Swaps and Derivatives Association",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-08T15:19:47Z",
+      "documentType": "Report",
+      "impactScore": 5.5,
+      "url": "https://www.isda.org/2026/12/08/isda-in-review-november-2026/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "E1071615-5ACD-506D-8702-EF3FD210D1E7",
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+      "summary": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…",
+      "regulatorCode": "SEC",
+      "regulatorName": "Securities and Exchange Commission",
+      "region": "Americas",
+      "publicationDate": "2026-12-08T14:06:33Z",
+      "documentType": "Proposed Rule",
+      "impactScore": 4.7,
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "tags": [
+        "Trading Venues",
+        "Crypto Derivatives"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "B7E34D22-30D6-52F5-B7CD-4622ABBBC412",
+      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "summary": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
+      "regulatorCode": "SEC",
+      "regulatorName": "Securities and Exchange Commission",
+      "region": "Americas",
+      "publicationDate": "2026-12-08T12:10:05Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "tags": [
+        "Trading Venues",
+        "Cross-border",
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "5A2B0E04-B32D-5AC0-8A52-BABE209F2E9F",
+      "title": "Market Misconduct Tribunal bans Sir Dickson Poon from listed company management and securities trading for three years over insider dealing and disclosure breaches",
+      "summary": "Securities and Futures Commission published: Market Misconduct Tribunal bans Sir Dickson Poon from listed company management and securities trading for three years over insider dealing and disclosure breaches",
+      "regulatorCode": "SFC",
+      "regulatorName": "Securities and Futures Commission",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-08T11:32:25Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR209",
+      "tags": [
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "50B8B9DD-BAFC-5CA6-A9C9-1F9D8D12EC84",
+      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 08, 2026",
+      "summary": "Tenor 14-day Notified Amount (in &#8377; crore) 1,00,000 Total amount of bids received (in &#8377; crore) 1,32,690 Amount allotted (in &#8377; crore) 1,00,016 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.02 Partial Allotment Percentage of bids received at cut off rate (%) 60.82 Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1669",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-08T10:30:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64147",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "0D405D00-3029-527E-B0D5-D24DC9CEE1D1",
+      "title": "Money Market Operations as on December 07, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 8,04,312.44 5.99 1.00-6.50 I. Call Money 17,113.25 6.06 4.30-6.20 II. Triparty Repo 5,83,471.90 5.97 5.00-6.25 III. Market Repo 1,94,855.74 6.02 1.00-6.50 IV. Repo in Corporate Bond 8,871.55 6.19 6.10-6.40 B. Term Segment I. Notice Money ** 543.30 5.83 5.60-6.13 II. Term Money @@ 1,029.00 - 5.95-6.90 III. Triparty Repo 4,988.00 6.00 5.30-6.24 IV. Market Repo 2,216.93 6.20 6.15-6.32 V. Repo in Corporate Bond 364.00 7.85 7.85-7.85 RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operatio",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-08T09:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 5.9,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64146",
+      "tags": [
+        "Margin",
+        "Clearing Obligation",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "9C9D1982-5B55-5BA6-A536-C9FAC21A364C",
+      "title": "Philip R. Lane: Interview with Le Monde",
+      "summary": "European Central Bank published: Philip R. Lane: Interview with Le Monde",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-12-08T07:30:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    }
+  ]
+}
