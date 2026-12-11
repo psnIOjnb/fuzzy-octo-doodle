@@ -1,18 +1,57 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T08:59:08Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T10:34:09Z",
   "publications": [
     {
-      "id": "76BB30B0-F1EC-5DA6-83D0-897E6F98302A",
-      "title": "Foreign Exchange Turnover Data: November 23, 2026 – November 27, 2026",
-      "summary": "The Reserve Bank of India today released the data showing daily merchant and Inter-Bank transactions in foreign exchange for the period November 23, 2026 &ndash; November 27, 2026. All Figures are in USD Millions Position Date MERCHANT INTER BANK FCY / INR FCY / FCY FCY / INR FCY / FCY Spot Forward Cancellation of Forwards Spot Forward Cancellation of Forwards Spot Swap Forward Spot Swap Forward Purchases 23-11-2026 5,738 1,728 1,863 530 377 229 19,098 23,996 2,136 6,604 3,250 213 25-11-2026 10,010 2,139 1,454 882 670 482 26,033 21,985 2,335 8,717 5,755 343 26-11-2026 4,127 2,949 5,971 697 1,136 1,357 18,093 25,553 2,075 7,264 3,422 763 27-11-2026 6,919 2,728 3,375 607 1,027 801 24,486 27,723 1,506 7,331 4,890 817 Sales 23-11-2026 5,127 3,784 664 531 352 230 18,176 19,793 2,298 6,556 3,281 212 25-11-2026 8,887 3,368 1,014 891 673 485 24,964 21,652 1,620 8,586 5,794 344 26-11-2026 4,355 7",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-10T11:55:00Z",
-      "documentType": "Publication",
+      "id": "9A9F19ED-992E-5C64-89AA-3EA10B3D4D5E",
+      "title": "ESMA identifies areas for improvement in intangible assets reporting",
+      "summary": "ESMA identifies areas for improvement in intangible assets reporting 10 December 2026 Financial reporting Issuer disclosure The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, publishes More than meets the eye : A thematic study on the accounting of intangible assets in the EEA . The study identifies recurring accounting challenges and opportunities to improve how companies report intangible assets, making information clearer and more useful for investors. Drawing on financial reports prepared under the European Single Electronic Format ( ESEF ) from 2020 to 2025, case discussions, and a review of financial statement disclosures by 60 issuers across 16 EEA countries, the study finds that the importance and composition of recognised intangible assets vary across sectors and companies. ESMA encourages issuers to provide clearer, compan",
+      "regulatorCode": "ESMA",
+      "regulatorName": "European Securities and Markets Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-11T10:33:56Z",
+      "documentType": "Report",
       "impactScore": 5.0,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64168",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting",
+      "tags": [
+        "Trade Reporting",
+        "Trading Venues",
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "01DB99CC-EA97-5EDC-BFDD-60DC439D7F5C",
+      "title": "Jimmy Kvarnström appointed Vice-Chair of ESMA",
+      "summary": "Jimmy Kvarnström appointed Vice-Chair of ESMA 10 December 2026 About ESMA Board of Supervisors Press Releases The Board of Supervisors of the European Securities and Markets Authority (ESMA) has appointed Jimmy Kvarnström as its next Vice-Chair. Mr Kvarnström is the Executive Director of Markets at the Swedish Financial Supervisory Authority (Finansinspektionen). He will serve as ESMA's Vice-Chair for a two-and-a-half-year term, from 16 December 2026 to 15 June 2029. He will be succeeding Vojtěch Belling, Executive Director of the Financial Market Regulation and International Cooperation Department at the Czech National Bank (CNB), who has completed two consecutive terms and is not eligible for reappointment. Mr. Belling will continue to serve on ESMA's Board of Supervisors as a representative of the CNB. Carlo Comporti, ESMA Chair, said: \"I am pleased to announce the appointment of Jimm",
+      "regulatorCode": "ESMA",
+      "regulatorName": "European Securities and Markets Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-11T10:33:56Z",
+      "documentType": "Publication",
+      "impactScore": 5.7,
+      "url": "https://www.esma.europa.eu/press-news/esma-news/jimmy-kvarnstrom-appointed-vice-chair-esma",
+      "tags": [
+        "Clearing Obligation",
+        "Trade Reporting",
+        "Capital Requirements",
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "16E14A86-9AC3-53F9-94FB-EF99C461D89E",
+      "title": "FCA confirms changes to listing rules for closed-ended investment funds",
+      "summary": "The FCA has today confirmed changes to its listing rules for closed-ended investment funds. The changes strengthen safeguards where conflicts of interest arise, while preserving shareholder rights.The FCA is:Strengthening board independence protections when a fund is appointing a new investment manager.Supporting boards acting independently of any investment manager.Extending relevant related-party protections to proposed investment managers and their associates, ensuring consistent protections for all changes to investment manager fees and strategies.Recognising certain relationships between directors and substantial shareholders that proposed them for appointment.Shareholder rights are established in law. These targeted changes build on those principles and help to ensure the FCA's listing rules support effective governance, investor protection and market confidence in closed-end inves",
+      "regulatorCode": "FCA",
+      "regulatorName": "Financial Conduct Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-11T10:18:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-listing-rules-closed-ended-investment-funds",
       "tags": [
         "Trading Venues"
       ],
@@ -20,71 +59,191 @@
       "deadline": null
     },
     {
-      "id": "5D28B59E-1356-5F52-8E0B-67FEC15425F8",
-      "title": "Foreign Exchange Turnover Data: November 16, 2026 – November 20, 2026",
-      "summary": "The Reserve Bank of India today released the data showing daily merchant and Inter-Bank transactions in foreign exchange for the period November 16, 2026 &ndash; November 20, 2026. All Figures are in USD Millions Position Date MERCHANT INTER BANK FCY / INR FCY / FCY FCY / INR FCY / FCY Spot Forward Cancellation of Forwards Spot Forward Cancellation of Forwards Spot Swap Forward Spot Swap Forward Purchases 16-11-2026 5,427 1,118 1,016 651 294 339 16,663 25,398 1,411 7,970 3,638 212 17-11-2026 6,314 1,085 686 557 241 125 18,622 25,211 1,676 7,710 1,939 273 18-11-2026 5,417 1,958 1,076 700 209 186 19,986 30,472 2,326 7,108 2,405 235 19-11-2026 7,292 1,237 779 559 301 321 22,228 25,520 2,235 7,049 3,226 867 20-11-2026 6,217 2,177 1,860 384 333 151 22,093 27,377 2,732 6,255 2,563 434 Sales 16-11-2026 6,670 1,943 710 654 219 339 16,150 25,159 730 7,889 2,935 213 17-11-2026 5,406 2,252 733 556 ",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-10T11:50:00Z",
+      "id": "A4AF47EA-0C5A-567A-B275-5A7DC83A7688",
+      "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+      "summary": "The Prudential Regulation Authority (PRA) has today finalised new rules designed to support the safe, long-term use of funded reinsurance, by better reflecting its risks on UK life insurers’ balance sheets.",
+      "regulatorCode": "BOE",
+      "regulatorName": "Bank of England / PRA",
+      "region": "Europe",
+      "publicationDate": "2026-12-11T10:00:00Z",
       "documentType": "Publication",
-      "impactScore": 5.0,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64167",
+      "impactScore": 3.0,
+      "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
       "tags": [
-        "Trading Venues"
+        "General"
       ],
       "fullText": null,
       "deadline": null
     },
     {
-      "id": "199FA82F-E8AB-57B2-9D13-7AEE1020B418",
-      "title": "Foreign Exchange Turnover Data: November 09, 2026 – November 13, 2026",
-      "summary": "The Reserve Bank of India today released the data showing daily merchant and Inter-Bank transactions in foreign exchange for the period November 09, 2026 &ndash; November 13, 2026. All Figures are in USD Millions Position Date MERCHANT INTER BANK FCY / INR FCY / FCY FCY / INR FCY / FCY Spot Forward Cancellation of Forwards Spot Forward Cancellation of Forwards Spot Swap Forward Spot Swap Forward Purchases 09-11-2026 5,262 1,510 783 445 143 145 14,279 16,841 1,301 5,058 2,929 134 11-11-2026 2,861 1,205 1,046 345 374 276 13,938 11,352 1,523 4,125 1,492 225 12-11-2026 6,906 1,958 1,493 477 328 257 25,033 26,679 2,049 7,997 2,690 425 13-11-2026 5,286 1,454 1,338 377 177 334 13,848 24,682 1,201 6,419 1,806 334 Sales 09-11-2026 3,758 1,348 1,950 443 152 144 13,817 15,685 1,204 4,762 2,955 133 11-11-2026 2,454 3,003 1,079 349 397 276 13,058 10,655 1,231 4,146 1,431 224 12-11-2026 7,628 2,737 1,",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
+      "id": "791DA561-D75A-5A05-91F2-B4F3924D705F",
+      "title": "Circular to intermediaries Infrastructure migration of HKEX Access Management Portal for ECP",
+      "summary": "Securities and Futures Commission published: Circular to intermediaries Infrastructure migration of HKEX Access Management Portal for ECP",
+      "regulatorCode": "SFC",
+      "regulatorName": "Securities and Futures Commission",
       "region": "Asia-Pacific",
-      "publicationDate": "2026-12-10T11:45:00Z",
-      "documentType": "Publication",
-      "impactScore": 5.0,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64166",
+      "publicationDate": "2026-12-11T09:05:57Z",
+      "documentType": "Guidance",
+      "impactScore": 4.0,
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC84",
       "tags": [
-        "Trading Venues"
+        "General"
       ],
       "fullText": null,
       "deadline": null
     },
     {
-      "id": "15D83917-4A95-5CBB-ACAA-273399BBADF7",
-      "title": "Foreign Exchange Turnover Data: November 02, 2026 – November 06, 2026",
-      "summary": "The Reserve Bank of India today released the data showing daily merchant and Inter-Bank transactions in foreign exchange for the period November 02, 2026 &ndash; November 06, 2026. All Figures are in USD Millions Position Date MERCHANT INTER BANK FCY / INR FCY / FCY FCY / INR FCY / FCY Spot Forward Cancellation of Forwards Spot Forward Cancellation of Forwards Spot Swap Forward Spot Swap Forward Purchases 02-11-2026 5,504 967 497 794 701 365 17,804 29,163 1,693 6,830 2,403 388 03-11-2026 5,483 1,333 909 772 303 254 18,728 26,632 2,519 7,512 2,299 164 04-11-2026 5,297 1,891 1,953 529 544 427 20,648 29,627 2,031 9,465 2,143 318 05-11-2026 6,321 1,621 1,134 426 317 413 19,892 21,589 1,934 8,107 2,659 292 06-11-2026 6,216 992 2,271 543 292 320 21,282 22,729 1,961 6,814 2,402 655 Sales 02-11-2026 5,860 2,194 560 785 711 365 17,116 26,259 1,239 6,694 2,402 387 03-11-2026 5,698 3,129 664 771 30",
+      "id": "4F74B45A-DB65-5301-95C1-2F7749F5247F",
+      "title": "Money Market Operations as on December 10, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,69,488.37 5.81 1.00-6.30 I. Call Money 13,737.15 5.82 4.80-5.95 II. Triparty Repo 5,58,031.10 5.80 5.50-5.95 III. Market Repo 1,88,304.22 5.82 1.00-5.95 IV. Repo in Corporate Bond 9,415.90 6.09 6.05-6.30 B. Term Segment I. Notice Money ** 119.80 5.78 5.60-5.85 II. Term Money @@ 559.00 - 6.10-6.85 III. Triparty Repo 4,931.00 5.83 5.78-5.90 IV. Market Repo 274.07 6.31 6.28-6.32 V. Repo in Corporate Bond 1,922.88 8.20 8.20-8.20 RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation ",
       "regulatorCode": "RBI",
       "regulatorName": "Reserve Bank of India",
       "region": "Asia-Pacific",
-      "publicationDate": "2026-12-10T11:40:00Z",
-      "documentType": "Publication",
-      "impactScore": 5.0,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64165",
-      "tags": [
-        "Trading Venues"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "306BBF43-9C75-5274-9573-295A92B60273",
-      "title": "Money Market Operations as on December 09, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,50,162.95 5.85 4.80-6.30 I. Call Money 17,856.97 5.94 4.80-6.00 II. Triparty Repo 5,39,888.95 5.82 5.65-6.00 III. Market Repo 1,83,834.38 5.89 5.00-6.00 IV. Repo in Corporate Bond 8,582.65 6.12 6.05-6.30 B. Term Segment I. Notice Money ** 239.50 5.89 5.55-6.10 II. Term Money @@ 745.50 - 6.01-6.85 III. Triparty Repo 420.00 5.81 5.80-5.85 IV. Market Repo 205.34 6.13 6.10-6.30 V. Repo in Corporate Bond 614.00 7.75 7.75-7.75 RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation (b) ",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-10T09:00:00Z",
+      "publicationDate": "2026-12-11T09:00:00Z",
       "documentType": "Publication",
       "impactScore": 5.9,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64163",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175",
       "tags": [
         "Margin",
         "Clearing Obligation",
         "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "80D94930-3F26-5A8C-B2E5-A9D4832FC6B8",
+      "title": "Semiannual Report on Currency and Monetary Control (Summary)",
+      "summary": "Bank of Japan published: Semiannual Report on Currency and Monetary Control (Summary)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-11T05:00:00Z",
+      "documentType": "Report",
+      "impactScore": 5.0,
+      "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "115E3D4C-79E2-513C-863F-62C0ED0564B6",
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "regulatorCode": "FRB",
+      "regulatorName": "Federal Reserve Board",
+      "region": "Americas",
+      "publicationDate": "2026-12-10T16:45:00Z",
+      "documentType": "Final Rule",
+      "impactScore": 6.1,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "tags": [
+        "Capital Requirements"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "8D3AC45E-2ABF-5AE4-868F-AB80117E6776",
+      "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "summary": "The Reserve Bank of India (RBI) had set up a Committee to develop a Framework for Responsible and Ethical Enablement of Artificial Intelligence (FREE-AI) in the Financial Sector on December 26, 2024 . The Committee, after extensive deliberations with various stakeholders, submitted its report on August 13, 2025 which has since been published. 2. Basis the above report and further consultation, the Reserve Bank has prepared the &lsquo; Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026 ', as a principle-based framework with best-practices, to guide entities adopting AI. This covers institutional AI strategy and policy, innovation and experimentation, AI lifecycle management, third-party AI and dependencies, evolving AI capabilities, customer protection, security and resilience, and monitoring and independent oversight. The Guidance covers all entitie",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-10T15:40:00Z",
+      "documentType": "Guidance",
+      "impactScore": 5.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "302D17A8-559D-5459-B433-2A9C74C38B7E",
+      "title": "Strengthening global financial resilience in a changing world",
+      "summary": "In this article, FSB Chair, Andrew Bailey, discusses the FSB’s work to strengthen resilience and modernise regulation in the face of new technologies and evolving market structures.",
+      "regulatorCode": "FSB",
+      "regulatorName": "Financial Stability Board",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-10T15:07:31Z",
+      "documentType": "Publication",
+      "impactScore": 3.5,
+      "url": "https://www.fsb.org/2026/12/duplicate-strengthening-global-financial-resilience-the-fsb-and-g20s-shared-mission/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "395C16E9-7F4A-593C-8311-F84D6B2649B5",
+      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+      "summary": "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect current business practices and technological capabilities. The Commission also proposed a…",
+      "regulatorCode": "SEC",
+      "regulatorName": "Securities and Exchange Commission",
+      "region": "Americas",
+      "publicationDate": "2026-12-10T14:57:00Z",
+      "documentType": "Proposed Rule",
+      "impactScore": 4.7,
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "tags": [
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "27632E04-C796-5A3E-8DA1-FD95C6132BAA",
+      "title": "Life Income Funds, Restricted Life Income Funds, and Variable Benefits Accounts",
+      "summary": "Life Income Funds, Restricted Life Income Funds, and Variable Benefits Accounts Melody.Mazerolle@osfi-bsif.gc.ca Thu, 12/10/2026 - 09:29 Date December 10, 2026 Link /en/supervision/pensions/administering-pension-plans/guidance-topic/life-income…",
+      "regulatorCode": "OSFI",
+      "regulatorName": "Office of the Superintendent of Financial Institutions",
+      "region": "Americas",
+      "publicationDate": "2026-12-10T14:29:59Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.osfi-bsif.gc.ca/en/life-income-funds-restricted-life-income-funds-variable-benefits-accounts-1",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "23488C0E-7FE2-5F2F-8A56-C887BDB48EC7",
+      "title": "JSE Investor Avenue Podcast Episode 19 | Tax-Savvy Investing: How to Maximize Your Returns",
+      "summary": "JSE Investor Avenue Podcast Episode 19 | Tax-Savvy Investing: How to Maximize Your Returns Could the way you manage tax make a bigger difference to your wealth than you think?​ ​ Tax can influence investment returns, but its impact depends on how you invest, the assets you choose and the structure through which you hold them. In the latest episode of #JSEInvestorAvenue , Viwe Tini, CEO and Founder of Sande Capital, joins our host, Gugulethu Mfuphi, to explore tax-aware wealth building and the factors investors should consider before making financial decisions. From property, trusts and shares to retirement contributions and tax-free savings accounts, the conversation examines how personal goals, risk tolerance and access to your money can shape your investment approach.​ ​ Watch now and learn how a better understanding of tax can support more informed investment decisions NdivhuwoM Thu, ",
+      "regulatorCode": "JSE",
+      "regulatorName": "Johannesburg Stock Exchange",
+      "region": "MEA",
+      "publicationDate": "2026-12-10T11:13:32Z",
+      "documentType": "Publication",
+      "impactScore": 3.6,
+      "url": "https://www.jse.co.za/podcasts/jse-investor-avenue/jse-investor-avenue-podcast-episode-19-taxsavvy-investing-how-maximize",
+      "tags": [
+        "Trade Reporting",
+        "Capital Requirements"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "05685E60-E33B-5F81-8670-7779773425B7",
+      "title": "Making fca.org.uk simpler, clearer and easier to use",
+      "summary": "People come to fca.org.uk with a job to do, whether that’s applying for authorisation, accessing My FCA, or understanding our latest rules and guidance. So the information on fca.org.uk needs to be clear, easy to navigate, and straightforward to act on.That’s why we are constantly making changes to our site to make our information and services easier to find and understand.We're keen to better understand firms' regulatory experience, including what's working well, and where we could make improvements. It’s part of our work to become a smarter regulator and make it easier for firms to get things right.A clearer fca.org.ukIn December, we’re introducing a new look and feel for the website.We’re introducing clearer search and navigation, designed to make it easier to find important information and services, such as the Financial Services Register.We've also been improving how we organise and",
+      "regulatorCode": "FCA",
+      "regulatorName": "Financial Conduct Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-10T10:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.fca.org.uk/news/blogs/making-fca-org-simpler-clearer-and-easier-use",
+      "tags": [
+        "General"
       ],
       "fullText": null,
       "deadline": null
@@ -117,295 +276,6 @@
       "documentType": "Report",
       "impactScore": 5.0,
       "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "8E81831C-85B4-5500-A704-C9BC82434E9B",
-      "title": "New speech by Kelvin Wong: Speech at the ceremony of HKEJ’s Listed Company Awards of Excellence 2026",
-      "summary": "Securities and Futures Commission published: New speech by Kelvin Wong: Speech at the ceremony of HKEJ’s Listed Company Awards of Excellence 2026",
-      "regulatorCode": "SFC",
-      "regulatorName": "Securities and Futures Commission",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-10T08:10:23Z",
-      "documentType": "Speech",
-      "impactScore": 1.5,
-      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR212",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "E4DA0DCD-82CA-5EBC-BD5D-4188F1B5D74C",
-      "title": "Basic Figures on Fails (Nov.)",
-      "summary": "Bank of Japan published: Basic Figures on Fails (Nov.)",
-      "regulatorCode": "BOJ",
-      "regulatorName": "Bank of Japan",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-10T07:30:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "E4079863-B046-519F-9D54-B1BEC1FE3AFF",
-      "title": "Frank Elderson: Interview with Milano Finanza",
-      "summary": "European Central Bank published: Frank Elderson: Interview with Milano Finanza",
-      "regulatorCode": "ECB",
-      "regulatorName": "European Central Bank",
-      "region": "Europe",
-      "publicationDate": "2026-12-10T07:00:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "99C419F1-4BB9-5FA2-B921-7E97C11E5562",
-      "title": "Appointments to the Payments System Board",
-      "summary": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
-      "regulatorCode": "RBA",
-      "regulatorName": "Reserve Bank of Australia",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-10T05:45:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "7DFEA09C-E976-523A-A15B-7CBF17F5B2F1",
-      "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "summary": "Bank of Japan published: (Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "regulatorCode": "BOJ",
-      "regulatorName": "Bank of Japan",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-10T02:00:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "E1F10E0E-E95D-55F3-BE1F-108328C31CED",
-      "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "summary": "Bank of Japan published: (Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "regulatorCode": "BOJ",
-      "regulatorName": "Bank of Japan",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-10T02:00:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "5ABB6437-CC5A-5FA8-8C4D-D8AC7BD187CB",
-      "title": "Quarterly Superannuation Product Statistics",
-      "summary": "Breadcrumb Home Statistical Publication Quarterly Superannuation Product Statistics Superannuation Published 10 December 2026 Print On this page On this page The files for the September 2026 quarterly superannuation product statistics are temporarily unavailable. Updated versions will be made available shortly. APRA publishes statistics on the superannuation products on a quarterly basis. The Quarterly Superannuation Product Statistics (QSPS) leverages new reporting standards implemented in Phase 1 of the Superannuation Data Transformation project to increase the transparency of the superannuation industry. The QSPS publication lists all superannuation products offered by each APRA-regulated superannuation fund and the investment menus and investment options available through these products. The publication also contains granular information on fees and costs, investment performance, inv",
-      "regulatorCode": "APRA",
-      "regulatorName": "Australian Prudential Regulation Authority",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-10T00:00:00Z",
-      "documentType": "Report",
-      "impactScore": 5.0,
-      "url": "https://www.apra.gov.au/news-and-publications/quarterly-superannuation-product-statistics",
-      "tags": [
-        "Trade Reporting"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "2FC63DE4-F0CD-5618-9886-156D130473EC",
-      "title": "Corporate Goods Price Index (Nov.)",
-      "summary": "Bank of Japan published: Corporate Goods Price Index (Nov.)",
-      "regulatorCode": "BOJ",
-      "regulatorName": "Bank of Japan",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-09T23:50:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "2F8D1570-E3C1-523F-BF3B-81B021FD67E3",
-      "title": "Federal Reserve issues FOMC statement",
-      "summary": "Federal Reserve issues FOMC statement",
-      "regulatorCode": "FRB",
-      "regulatorName": "Federal Reserve Board",
-      "region": "Americas",
-      "publicationDate": "2026-12-09T19:00:00Z",
-      "documentType": "Statement",
-      "impactScore": 3.0,
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "DD209ECB-1C77-545D-A98A-9F33CE28B02C",
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "regulatorCode": "FRB",
-      "regulatorName": "Federal Reserve Board",
-      "region": "Americas",
-      "publicationDate": "2026-12-09T19:00:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "FD6922C6-EE0A-50FA-836F-A763AF2594B6",
-      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-      "summary": "European Central Bank published: Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-      "regulatorCode": "ECB",
-      "regulatorName": "European Central Bank",
-      "region": "Europe",
-      "publicationDate": "2026-12-09T17:30:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-      "tags": [
-        "Crypto Derivatives"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "8D3840E3-E1D8-52EB-A2A5-0E52F8D2310E",
-      "title": "First meeting of the Systemic Resilience Council",
-      "summary": "The Systemic Resilience Council brings together authorities and industry leaders to strengthen the cyber and operational resilience of the UK financial system.",
-      "regulatorCode": "BOE",
-      "regulatorName": "Bank of England / PRA",
-      "region": "Europe",
-      "publicationDate": "2026-12-09T15:00:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "B9DCAEAB-D735-55FD-AA73-635531975E9F",
-      "title": "FSB Regional Consultative Group for the Commonwealth of Independent States meets in Dilijan",
-      "summary": "Central Bank of Armenia hosts the FSB CIS group in Dilijan.",
-      "regulatorCode": "FSB",
-      "regulatorName": "Financial Stability Board",
-      "region": "International Bodies",
-      "publicationDate": "2026-12-09T15:00:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.5,
-      "url": "https://www.fsb.org/2026/12/fsb-regional-consultative-group-for-the-commonwealth-of-independent-states-meets-in-dilijan-2/",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "D692393E-B765-5A15-AFDE-10B1A93F397A",
-      "title": "Opening remarks on tokenisation at the Global Financial Regulators Summit",
-      "summary": "Martin Moloney, Deputy Secretary General of the FSB, asks what is the way forward for tokenisation, at the Global Financial Regulators Summit, Anbu Dhabi.",
-      "regulatorCode": "FSB",
-      "regulatorName": "Financial Stability Board",
-      "region": "International Bodies",
-      "publicationDate": "2026-12-09T12:51:09Z",
-      "documentType": "Speech",
-      "impactScore": 2.0,
-      "url": "https://www.fsb.org/2026/12/opening-remarks-on-tokenisation-at-the-global-financial-regulators-summit/",
-      "tags": [
-        "Crypto Derivatives"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "07C0A701-7D24-5AE5-913E-800DD19F72BF",
-      "title": "Home and travel insurance: update on our commitments",
-      "summary": "The FCA has seen encouraging improvements in home and travel insurance claims handling following Which?’s super-complaint, and will continue monitoring firms and taking action to ensure better consumer outcomes. We have made substantial progress against the commitments we made in response to Which?'s super-complaint on home and travel insurance in December 2025, and firms have changed how they work as a result.We have challenged firms to strengthen claims handling and oversight, resulting in 15 firms taking action to improve systems and controls. This includes senior managers taking personal accountability for making improvements in 12 firms, and skilled persons reviews and enforcement investigations in 3.Firms have made improvements ranging from how they identify and monitor vulnerable consumers; improving how they communicate to customers about issues like storm cover and maintenance r",
-      "regulatorCode": "FCA",
-      "regulatorName": "Financial Conduct Authority",
-      "region": "Europe",
-      "publicationDate": "2026-12-09T10:01:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://www.fca.org.uk/news/statements/home-travel-insurance-update-commitments",
-      "tags": [
-        "Market Conduct"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "10F2585C-839F-580C-9501-B9154F3FF480",
-      "title": "SFC bans Xu Tao for 21 months",
-      "summary": "Securities and Futures Commission published: SFC bans Xu Tao for 21 months",
-      "regulatorCode": "SFC",
-      "regulatorName": "Securities and Futures Commission",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-09T08:30:42Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR210",
-      "tags": [
-        "Market Conduct"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "196B807C-2AC3-5CF6-869F-D755D5512FC8",
-      "title": "New speech by Kelvin Wong: Panel Moderator’s Remarks at 2026 Global Forum on Private Pensions",
-      "summary": "Securities and Futures Commission published: New speech by Kelvin Wong: Panel Moderator’s Remarks at 2026 Global Forum on Private Pensions",
-      "regulatorCode": "SFC",
-      "regulatorName": "Securities and Futures Commission",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-09T07:02:27Z",
-      "documentType": "Speech",
-      "impactScore": 1.5,
-      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR211",
       "tags": [
         "General"
       ],
