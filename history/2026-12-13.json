@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T08:51:00Z",
+  "publications": [
+    {
+      "id": "B46FA0FD-ED2C-5432-990B-308241F2908F",
+      "title": "ESMA seeks market input to assess the effectiveness of the Active Account Requirement",
+      "summary": "ESMA seeks market input to assess the effectiveness of the Active Account Requirement 11 December 2026 CCP The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has today launched a Call for Evidence on the effectiveness of the Active Account Requirement . The Call for Evidence aims to gather information from market participants on how the Active Account Requirement is working in practice. This includes whether it is achieving its objectives of reducing excessive reliance on systemically important third-country central counterparties (CCPs) and strengthening the resilience of EU clearing markets. It also seeks views on complementing measures that could further enhance the Active Account Requirement framework. ESMA invites market participants, including CCPs, clearing members, their clients, and other relevant stakeholders, to share the",
+      "regulatorCode": "ESMA",
+      "regulatorName": "European Securities and Markets Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-12T10:42:15Z",
+      "documentType": "Publication",
+      "impactScore": 5.7,
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement",
+      "tags": [
+        "CCP Risk",
+        "Clearing Obligation",
+        "Trade Reporting",
+        "Cross-border"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "972FABB0-4913-55B9-8B63-E861D62A8B55",
+      "title": "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7470 of 2023",
+      "summary": "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7470 of 2023",
+      "regulatorCode": "SEBI",
+      "regulatorName": "Securities and Exchange Board of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-12T10:42:15Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-chennai-commodities-defaulter-pan-agopg2342m-in-the-matter-of-first-futures-and-stocks-private-limited-under-recovery-certificate-no-7470-of-2023_106240.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "67E2FFBD-2DFE-5C8A-B8A0-990365F05661",
+      "title": "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7469 of 2023",
+      "summary": "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7469 of 2023",
+      "regulatorCode": "SEBI",
+      "regulatorName": "Securities and Exchange Board of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-12T10:42:15Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-first-futures-and-stocks-private-limited-defaulter-pan-aabcf1127b-in-the-matter-of-first-futures-and-stocks-private-limited-under-recovery-certificate-no-7469-of-2-_106238.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    }
+  ]
+}
