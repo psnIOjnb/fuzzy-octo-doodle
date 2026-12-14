@@ -1,38 +1,161 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T08:51:00Z",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T09:06:11Z",
   "publications": [
     {
-      "id": "B46FA0FD-ED2C-5432-990B-308241F2908F",
-      "title": "ESMA seeks market input to assess the effectiveness of the Active Account Requirement",
-      "summary": "ESMA seeks market input to assess the effectiveness of the Active Account Requirement 11 December 2026 CCP The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has today launched a Call for Evidence on the effectiveness of the Active Account Requirement . The Call for Evidence aims to gather information from market participants on how the Active Account Requirement is working in practice. This includes whether it is achieving its objectives of reducing excessive reliance on systemically important third-country central counterparties (CCPs) and strengthening the resilience of EU clearing markets. It also seeks views on complementing measures that could further enhance the Active Account Requirement framework. ESMA invites market participants, including CCPs, clearing members, their clients, and other relevant stakeholders, to share the",
-      "regulatorCode": "ESMA",
-      "regulatorName": "European Securities and Markets Authority",
-      "region": "Europe",
-      "publicationDate": "2026-12-12T10:42:15Z",
+      "id": "F1C7439B-71C1-5591-B80F-C68E9A11AA8D",
+      "title": "Money Market Operations as on December 13, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate Bond 0.00 - - B. Term Segment I. Notice Money ** 0.00 - - II. Term Money @@ 0.00 - - III. Triparty Repo 0.00 - - IV. Market Repo 0.00 - - V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation (b) Reverse Repo Operation 3. MSF # Sun, 13/12/2026 1 Mon, 14/12/2026 38.00 6.25 4. SDF Δ# Sun, 13/12/2026 1 Mon, 14/12/2026 1,51,147.00 5.75 5. Net li",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-14T11:45:00Z",
       "documentType": "Publication",
-      "impactScore": 5.7,
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement",
+      "impactScore": 5.9,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64193",
       "tags": [
-        "CCP Risk",
+        "Margin",
         "Clearing Obligation",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "A5FA0037-7C65-5D86-8E21-DE15E26424D1",
+      "title": "Money Market Operations as on December 12, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate Bond 0.00 - - B. Term Segment I. Notice Money ** 0.00 - - II. Term Money @@ 0.00 - - III. Triparty Repo 0.00 - - IV. Market Repo 0.00 - - V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation (b) Reverse Repo Operation 3. MSF # Sat, 12/12/2026 1 Sun, 13/12/2026 42.00 6.25 Sat, 12/12/2026 2 Mon, 14/12/2026 0.00 6.25 4. SDF Δ# Sat, 12/12/2026 ",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-14T11:40:00Z",
+      "documentType": "Publication",
+      "impactScore": 5.9,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64192",
+      "tags": [
+        "Margin",
+        "Clearing Obligation",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "E739ACE7-D4ED-585B-8FD0-CEC1ADA3F765",
+      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 14, 2026",
+      "summary": "Tenor 14-day Notified Amount (in &#8377; crore) 50,000 Total amount of bids received (in &#8377; crore) 47,797 Amount allotted (in &#8377; crore) 47,797 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.02 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1713",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-14T10:30:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64191",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "6048ED3B-96C0-5942-A7C1-3CE2380D344A",
+      "title": "Money Market Operations as on December 11, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,40,457.44 5.83 4.50-7.75 I. Call Money 12,124.17 5.89 4.80-5.95 II. Triparty Repo 5,26,065.15 5.82 5.43-6.00 III. Market Repo 1,92,683.62 5.83 4.50-6.05 IV. Repo in Corporate Bond 9,584.50 6.13 5.95-7.75 B. Term Segment I. Notice Money ** 439.65 5.78 5.45-5.95 II. Term Money @@ 328.00 - 6.01-6.85 III. Triparty Repo 285.00 5.94 5.90-6.10 IV. Market Repo 525.00 6.32 6.32-6.32 V. Repo in Corporate Bond 2,328.88 8.20 8.20-8.20 RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation (b",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-14T09:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 5.9,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64190",
+      "tags": [
+        "Margin",
+        "Clearing Obligation",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "9CFF9C7E-6FAC-57C8-A100-117B0E5B7D3B",
+      "title": "Japanese Government Bonds Held by the Bank of Japan",
+      "summary": "Bank of Japan published: Japanese Government Bonds Held by the Bank of Japan",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-14T08:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "496B588B-4B31-5E08-96C2-0BA1E26B0060",
+      "title": "FSB consults on metrics for a common global approach to monitoring nonbank leverage in sovereign bond markets",
+      "summary": "FSB proposes a common analytical approach for authorities to identify and monitor vulnerabilities and financial stability risks related to nonbank leveraged trading strategies in sovereign bond markets.",
+      "regulatorCode": "FSB",
+      "regulatorName": "Financial Stability Board",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-14T06:00:01Z",
+      "documentType": "Consultation Paper",
+      "impactScore": 5.0,
+      "url": "https://www.fsb.org/2026/12/fsb-consults-on-metrics-for-a-common-global-approach-to-monitoring-nonbank-leverage-in-sovereign-bond-markets/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "4E3A59BC-895A-53C1-8B93-527076EE63DF",
+      "title": "Nonbank Leveraged Trading Strategies in Sovereign Bond Markets: Metrics for Financial Stability Monitoring – Consultation report",
+      "summary": "FSB seeks feedback on its proposed metrics to help authorities identify and monitor vulnerabilities and financial stability risks related to nonbank leveraged trading strategies in sovereign bond markets.",
+      "regulatorCode": "FSB",
+      "regulatorName": "Financial Stability Board",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-14T06:00:01Z",
+      "documentType": "Consultation Paper",
+      "impactScore": 6.5,
+      "url": "https://www.fsb.org/2026/12/nonbank-leveraged-trading-strategies-in-sovereign-bond-markets-metrics-for-financial-stability-monitoring-consultation-report/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "AAD1BDFF-488C-5D36-B4CD-D1B7DA5EB677",
+      "title": "Annual general insurance institution-level statistics",
+      "summary": "Breadcrumb Home Statistical Publication Annual general insurance institution-level statistics General insurance Published 14 December 2026 Print On this page On this page APRA publishes annual general insurance institution-level statistics for general insurers (level 1), general insurance groups (level 2) and Lloyd’s Australia. These statistics relate to financial performance, position and capital adequacy. The annual general insurance institution-level statistics includes financial year-end information at an individual insurer and insurance group level as well as Lloyd’s Australia. Statistics relate to financial performance, position and capital adequacy. Annual general insurance institution-level statistics December 2023 to June 2026 The database presents the annual statistics in a database format. Annual general insurance institution-level statistics - December 2023 to June 2026 XLSX ",
+      "regulatorCode": "APRA",
+      "regulatorName": "Australian Prudential Regulation Authority",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-14T02:55:11Z",
+      "documentType": "Report",
+      "impactScore": 5.6,
+      "url": "https://www.apra.gov.au/news-and-publications/annual-general-insurance-institution-level-statistics",
+      "tags": [
         "Trade Reporting",
-        "Cross-border"
+        "Capital Requirements"
       ],
       "fullText": null,
       "deadline": null
     },
     {
-      "id": "972FABB0-4913-55B9-8B63-E861D62A8B55",
-      "title": "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7470 of 2023",
-      "summary": "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7470 of 2023",
-      "regulatorCode": "SEBI",
-      "regulatorName": "Securities and Exchange Board of India",
+      "id": "C413450D-1CF2-5D9B-A0C6-B15B9EF37F5A",
+      "title": "Bank of Japan Accounts (December 10)",
+      "summary": "Bank of Japan published: Bank of Japan Accounts (December 10)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
       "region": "Asia-Pacific",
-      "publicationDate": "2026-12-12T10:42:15Z",
+      "publicationDate": "2026-12-14T01:00:00Z",
       "documentType": "Publication",
-      "impactScore": 4.5,
-      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-chennai-commodities-defaulter-pan-agopg2342m-in-the-matter-of-first-futures-and-stocks-private-limited-under-recovery-certificate-no-7470-of-2023_106240.html",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "tags": [
         "General"
       ],
@@ -40,18 +163,53 @@
       "deadline": null
     },
     {
-      "id": "67E2FFBD-2DFE-5C8A-B8A0-990365F05661",
-      "title": "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7469 of 2023",
-      "summary": "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7469 of 2023",
-      "regulatorCode": "SEBI",
-      "regulatorName": "Securities and Exchange Board of India",
+      "id": "E38622EB-4DDD-5D27-B5EB-959B35236094",
+      "title": "Annual private health insurance statistics",
+      "summary": "Breadcrumb Home Statistical Publication Annual private health insurance statistics Private health insurance Published 14 December 2026 Print On this page On this page APRA publishes statistics on the private health insurance industry on an annual basis. These statistics contains industry aggregate summaries as well as data at an individual insurer level relating to financial performance, position, membership and benefits. Annual private health insurance performance statistics Annual private health insurance performance statistics 2025-2026 The performance statistics contains data relating to financial performance and position at an individual insurer level. Annual private health insurance performance statistics database - 2025-2026 XLSX 503.75 KB ‧ 14 December 2026 The database presents the performance statistics in a database format. Annual private health insurance performance statistic",
+      "regulatorCode": "APRA",
+      "regulatorName": "Australian Prudential Regulation Authority",
       "region": "Asia-Pacific",
-      "publicationDate": "2026-12-12T10:42:15Z",
+      "publicationDate": "2026-12-14T00:00:00Z",
+      "documentType": "Report",
+      "impactScore": 5.0,
+      "url": "https://www.apra.gov.au/news-and-publications/annual-private-health-insurance-statistics",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "9B6E58AE-1BA7-50C2-8FD4-93666C7313B6",
+      "title": "Tankan (Dec.): Summary and Outline",
+      "summary": "Bank of Japan published: Tankan (Dec.): Summary and Outline",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-13T23:50:00Z",
       "documentType": "Publication",
-      "impactScore": 4.5,
-      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-first-futures-and-stocks-private-limited-defaulter-pan-aabcf1127b-in-the-matter-of-first-futures-and-stocks-private-limited-under-recovery-certificate-no-7469-of-2-_106238.html",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
       "tags": [
         "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "3192E51B-46D2-57B1-802E-3AAED86340C1",
+      "title": "Life insurance institution-level statistics",
+      "summary": "Breadcrumb Home Statistical Publication Life insurance institution-level statistics Life insurance Published 14 December 2026 Print On this page On this page APRA publishes life insurance institution-level statistics, on a biannual basis. These statistics relate to financial performance, position and capital adequacy. The life insurance institution-level statistics includes financial year-end information at an individual insurer. Statistics contains data relating to financial performance, position and capital adequacy at total entity level, and also specific to investment linked and non-investment linked business. Life insurance institution-level statistics December 2023 to June 2026 The database presents the statistics in a database format. Life insurance institution-level statistics database - December 2023 to June 2026 XLSX 507.75 KB ‧ 14 December 2026 Supporting documents Life insura",
+      "regulatorCode": "APRA",
+      "regulatorName": "Australian Prudential Regulation Authority",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-13T22:40:03Z",
+      "documentType": "Report",
+      "impactScore": 5.6,
+      "url": "https://www.apra.gov.au/news-and-publications/life-insurance-institution-level-statistics",
+      "tags": [
+        "Trade Reporting",
+        "Capital Requirements"
       ],
       "fullText": null,
       "deadline": null
