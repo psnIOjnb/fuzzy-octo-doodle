@@ -1,7 +1,422 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T09:06:11Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T15:04:05Z",
   "publications": [
+    {
+      "id": "B8414AB0-030A-5F3E-9627-376514F99FF8",
+      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026",
+      "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 16, 2026, as under: Sl. No. Notified Amount (&#8377; crore) Tenor (day) Window Timing Date of Reversal 1 2,00,000 14 09:30 AM to 10:00 AM December 30, 2026 (Wednesday) 2. The operational guidelines for the auction will be same as given in Reserve Bank's Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1722",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-15T19:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "5DB453B2-FC1E-5087-902E-53036793F2CD",
+      "title": "ESMA authorises fairCT as the Consolidated Tape Provider for bonds",
+      "summary": "ESMA authorises fairCT as the Consolidated Tape Provider for bonds 15 December 2026 Press Releases Trading The European Securities and Markets Authority (ESMA) has authorised fairCT B.V. (fairCT) to start operating as the Consolidated Tape Provider (CTP) for bonds. The tape will bring together post-trade information from trading venues and approved publication arrangements (APAs) into a single, continuous electronic data stream. This will provide a consolidated view of bond trading activity across the EU. Natasha Cazenave, ESMA’s Executive Director, said: “The authorisation of fairCT to operate the European consolidated tape for bonds is an important step in the establishment of the EU’s consolidated tapes across different asset classes. By bringing together trading information that is currently dispersed across different sources, the bond consolidated tape will make market data easier t",
+      "regulatorCode": "ESMA",
+      "regulatorName": "European Securities and Markets Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-15T15:03:49Z",
+      "documentType": "Publication",
+      "impactScore": 5.1,
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds",
+      "tags": [
+        "Trade Reporting",
+        "Trading Venues",
+        "Capital Requirements"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "FF8835E4-AEAC-5CD3-A734-17FD76EC2A4D",
+      "title": "ESMA calls on investors to check the status of their crypto providers",
+      "summary": "ESMA calls on investors to check the status of their crypto providers 15 December 2026 Digital Finance and Innovation Warnings and publications for investors The European Securities and Markets Authority (ESMA), the EU regulator and supervisor, is calling on consumers to verify whether their crypto-asset service provider is authorised in the European Union and to take action if it is not. Under the Markets in Crypto-Assets Regulation (MiCA), only authorised providers can offer crypto-asset services in the EU. Consumers using unauthorised providers may face significant risks, including limited protection if their provider fails, freezes withdrawals or mishandles their assets. ESMA encourages consumers to: Check the exact legal entity providing services in the ESMA Register . Act if their provider is unauthorised, consider their options and any applicable deadlines. Stay vigilant against s",
+      "regulatorCode": "ESMA",
+      "regulatorName": "European Securities and Markets Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-15T15:03:49Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers",
+      "tags": [
+        "Crypto Derivatives"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "FDC8E9F6-4395-5C67-999D-084D797ACB6A",
+      "title": "ESMA publishes its data-based assessment of the structure of EU equity markets",
+      "summary": "ESMA publishes its data-based assessment of the structure of EU equity markets 14 December 2026 Press Releases Trading The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published its report on the structure of European equity markets . The main trends identified in the call for evidence from April 2026 are persisting, while some areas of the market are showing signs of stabilisation. Carlo Comporti, ESMA Chair, said: “ European equity markets have evolved in recent years, with changes in how and where trading takes place. Our data-based analysis shows that at this stage no major urgent regulatory changes are needed, though attention should be given to ensure a level playing field across execution venues. Considering that certain trends are persisting, ESMA will continue to monitor how the markets function, particularly with reg",
+      "regulatorCode": "ESMA",
+      "regulatorName": "European Securities and Markets Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-15T15:03:49Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets",
+      "tags": [
+        "Trade Reporting",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "273C95CE-30A6-56D2-89F5-FFB166BE1EE0",
+      "title": "Review of Periodic Reporting format for Credit Rating Agencies",
+      "summary": "Review of Periodic Reporting format for Credit Rating Agencies",
+      "regulatorCode": "SEBI",
+      "regulatorName": "Securities and Exchange Board of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-15T15:03:49Z",
+      "documentType": "Report",
+      "impactScore": 5.0,
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "0C01B53F-B173-5563-99E2-B3913416248E",
+      "title": "Medway Credit Union Limited enters administration",
+      "summary": "Medway Credit Union Limited was placed into administration on 15 December 2026 and has now stopped trading. James Sleight and Stratford Hamilton of PKF Littlejohn Advisory LLP have been appointed as joint administrators. Medway Credit Union is a financial co-operative owned by its members. It is regulated by the Prudential Regulation Authority (PRA) and the FCA under Firm Reference Number (FRN) 213130.The Financial Services Compensation Scheme (FSCS) is stepping in to protect members and will return members’ money by 24 December 2026.Members who want more information from the FSCS about receiving their money can: email enquiries@fscs.org.ukcall 0800 678 1100 or 020 7741 4100, lines are open Monday to Friday from 9.00am to 5.00pm. view the FAQs on their websiteMembers who make or receive regular payments from their account (e.g., salary, rent or benefits) or want to discuss their accounts",
+      "regulatorCode": "FCA",
+      "regulatorName": "Financial Conduct Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-15T14:33:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.fca.org.uk/news/news-stories/medway-credit-union-limited-enters-administration",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "28198322-FA03-577F-94C6-15C5639357C5",
+      "title": "Introductory remarks by Michelle W. Bowman at the FSB virtual outreach event on the consultation report for regulatory and supervisory modernisation",
+      "summary": "In this speech, Michelle W. Bowman, Chair of the FSB Standing Committee on Supervisory and Regulatory Cooperation, discusses modernisation in the FSB context and why it matters.",
+      "regulatorCode": "FSB",
+      "regulatorName": "Financial Stability Board",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-15T12:01:51Z",
+      "documentType": "Consultation Paper",
+      "impactScore": 6.5,
+      "url": "https://www.fsb.org/2026/12/introductory-remarks-by-michelle-w-bowman-at-the-fsb-virtual-outreach-event-on-the-consultation-report-for-regulatory-and-supervisory-modernisation/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "73A9B61A-8155-5A9C-9F21-080BD61573D0",
+      "title": "Scheduled Banks’ Statement of Position in India as on November 30, 2026",
+      "summary": "(Amount in &#8377; crore) SCHEDULED COMMERCIAL BANKS (Including RRBs, SFBs, PBs and LABs) ALL SCHEDULED BANKS 28-Nov-2025# 15-Nov-2026 30-Nov-2026 28-Nov-2025# 15-Nov-2026 30-Nov-2026 I LIABILITIES TO THE BKG.SYSTEM (A) a) Demand & Time deposits from banks 322855.52 430427.65 444532.04 330192.55 438419.22 452263.11** b) Borrowings from banks 78658.89 84257.07 87363.52 78736.89 84318.11 87966.01 c) Other demand & time liabilities 31092.93 56182.64 54688.66 31558.75 56905.77 55396.00 II LIABILITIES TO OTHERS (A) a) Deposits (other than from banks) 24259498.80 28046925.91 28335254.00 24764569.79 28610504.85 28900673.39 i) Demand 3012860.92 3353328.67 3491913.49 3063406.99 3416265.45 3554286.93 ii) Time 21246637.88 24693597.24 24843340.52 21701162.80 25194239.40 25346386.46 b) Borrowings @ 879199.45 1093938.82 1040934.05 884674.14 1098945.51 1045892.97 c) Other demand & time liabilities 1055",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-15T10:10:00Z",
+      "documentType": "Statement",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64196",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "01A57C61-C437-522F-A2CA-2D8427F60A43",
+      "title": "Money Market Operations as on December 14, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,35,260.34 5.78 4.80-6.30 I. Call Money 11,992.83 5.84 4.80-6.00 II. Triparty Repo 5,22,739.55 5.75 5.30-5.88 III. Market Repo 1,91,759.41 5.83 5.00-5.95 IV. Repo in Corporate Bond 8,768.55 6.05 5.95-6.30 B. Term Segment I. Notice Money ** 145.40 5.75 5.55-5.85 II. Term Money @@ 995.50 - 6.40-7.08 III. Triparty Repo 762.50 5.92 5.75-6.25 IV. Market Repo 2,114.00 6.18 6.00-6.35 V. Repo in Corporate Bond 614.00 7.85 7.85-7.85 RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation Mo",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-15T09:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 5.9,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64195",
+      "tags": [
+        "Margin",
+        "Clearing Obligation",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "99534DB0-8271-5CB6-AE26-6EC9A31E7415",
+      "title": "SFC bans Pun Ko Fung for life for serious misconduct",
+      "summary": "Securities and Futures Commission published: SFC bans Pun Ko Fung for life for serious misconduct",
+      "regulatorCode": "SFC",
+      "regulatorName": "Securities and Futures Commission",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-15T08:43:16Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR213",
+      "tags": [
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "94AF3459-2636-5AEC-8565-8B0AF9B2C4D0",
+      "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+      "summary": "The abridged Global Monitoring Report on nonbank financial intermediation (NBFI) accompanies the new dashboard and is published biennially; fuller reports will appear in alternate years.",
+      "regulatorCode": "FSB",
+      "regulatorName": "Financial Stability Board",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-15T08:00:01Z",
+      "documentType": "Report",
+      "impactScore": 5.5,
+      "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "95615424-9376-506F-BFE4-4E68C777BAC2",
+      "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026: Methodological note for report and dashboard",
+      "summary": "Financial Stability Board published: Global Monitoring Report on Nonbank Financial Intermediation 2026: Methodological note for report and dashboard",
+      "regulatorCode": "FSB",
+      "regulatorName": "Financial Stability Board",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-15T08:00:01Z",
+      "documentType": "Report",
+      "impactScore": 5.5,
+      "url": "https://www.fsb.org/uploads/P151226-2.pdf",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "C22125BA-90C4-5DFE-8F90-B520B40BD7FB",
+      "title": "FSB reports rise in nonbank financial intermediation to $298.1 trillion in 2025",
+      "summary": "Nonbank financial intermediation assets hit a record share of global financial assets in 2025.",
+      "regulatorCode": "FSB",
+      "regulatorName": "Financial Stability Board",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-15T08:00:01Z",
+      "documentType": "Report",
+      "impactScore": 5.5,
+      "url": "https://www.fsb.org/2026/12/fsb-reports-rise-in-nonbank-financial-intermediation-to-298-1-trillion-in-2025/",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "06EBC82C-EA17-59FA-A610-D9F670B02DD0",
+      "title": "Circular to licensed corporations, SFC-licensed virtual asset service providers and associated entities – Protection of client information and handling of data breaches",
+      "summary": "Securities and Futures Commission published: Circular to licensed corporations, SFC-licensed virtual asset service providers and associated entities – Protection of client information and handling of data breaches",
+      "regulatorCode": "SFC",
+      "regulatorName": "Securities and Futures Commission",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-15T07:50:52Z",
+      "documentType": "Guidance",
+      "impactScore": 4.0,
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC86",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "F744E5E4-678B-5910-8762-E2B09EB50E6B",
+      "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
+      "summary": "We have decided it is no longer in the public interest to continue to defend the legal challenges to the motor finance compensation scheme. We previously disclosed errors in how data used to calculate compensation was categorised. As we continued to prepare our response to the legal challenges, we identified a further data categorisation inconsistency.We do not think it likely that combined they would have a significant impact, if any, on the average compensation individual consumers would have received under the scheme. However, we recognise their impact on the ongoing and heavily contested litigation.We have therefore asked the court and those challenging to stay litigation until 16 February 2027. This is when the court hearing would have begun and would allow an orderly transition to complaints handling without a scheme.",
+      "regulatorCode": "FCA",
+      "regulatorName": "Financial Conduct Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-15T07:01:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.fca.org.uk/news/statements/fca-not-defend-motor-finance-scheme-legal-challenges-sets-out-no-scheme-plans",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "3DB64D56-E58E-5842-BBEC-047C580D7B3D",
+      "title": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset standards",
+      "summary": "The Basel Committee on Banking Supervision today published assessment report on Hong Kong SAR’s implementation of the Basel III credit and operational risk weighted assets standards. Hong Kong SAR was assessed as compliant, which is the highest overall grade.",
+      "regulatorCode": "BIS",
+      "regulatorName": "Bank for International Settlements (BCBS / CPMI / IOSCO joint output)",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-15T00:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 5.0,
+      "url": "https://www.bis.org/media-releases/20261215-basel-committee-finds-hong-kong-sar-compliant-basel-iii-credit-and-operational-risk-weighted",
+      "tags": [
+        "Capital Requirements"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "878CC15C-56EE-5B9A-9303-4F5958A302EF",
+      "title": "Inflation, households, and central banks around the world",
+      "summary": "Which facts about households’ inflation expectations are universal across countries and demographic groups? Using homogeneous survey data from 32,000 respondents in 32 countries, we find substantial heterogeneity in inflation perceptions and expectations: older, male, and economically literate respondents report lower values, while unemployed and impatient respondents higher values.",
+      "regulatorCode": "BIS",
+      "regulatorName": "Bank for International Settlements (BCBS / CPMI / IOSCO joint output)",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-15T00:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 5.0,
+      "url": "https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "EE270FC4-D38A-5232-9227-792BD2F77BCB",
+      "title": "Tankan (Dec.): Comprehensive Data Set",
+      "summary": "Bank of Japan published: Tankan (Dec.): Comprehensive Data Set",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-14T23:50:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "D27E8E6F-7933-558F-8B79-AB0C3C5368C5",
+      "title": "Quarterly authorised deposit-taking institution statistics",
+      "summary": "Breadcrumb Home Statistical Publication Quarterly authorised deposit-taking institution statistics Banking Published 15 December 2026 Print On this page On this page APRA publishes statistics on authorised deposit-taking institutions (ADIs) on a quarterly basis. The industry performance statistics contains aggregate data on the financial performance and position, capital adequacy, asset quality, liquidity and key performance ratios of ADIs. This is supplemented by entity level statistics for key capital and liquidity data. The property exposures statistics contains aggregate data on the commercial property exposures, residential mortgages outstanding and new residential mortgage approvals of ADIs. Latest media release: APRA releases quarterly authorised deposit-taking institution statistics for September 2026 Quarterly authorised deposit-taking institution performance statistics Quarterl",
+      "regulatorCode": "APRA",
+      "regulatorName": "Australian Prudential Regulation Authority",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-14T23:00:00Z",
+      "documentType": "Report",
+      "impactScore": 5.6,
+      "url": "https://www.apra.gov.au/news-and-publications/quarterly-authorised-deposit-taking-institution-statistics",
+      "tags": [
+        "Trade Reporting",
+        "Capital Requirements"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "6AD79810-B926-5E76-917B-B2A621CBBC75",
+      "title": "Auction of Government of India Dated Securities",
+      "summary": "Government of India (GoI) has announced the sale (re-issue) of two dated securities for a notified amount of &#8377;33,000 crore as per the following details: Sr No Security Date of Repayment Notified Amount (&#8377; Crore) GoI specific Notification Auction Date Settlement Date 1 6.53% GS 2031 Sep 07, 2031 19,000 F.No.4(1)-B(W&M)/2026 dated December 14, 2026 December 18, 2026 (Friday) December 21, 2026 (Monday) 2 7.71% GS 2066 May 18, 2066 14,000 Total 33,000 2. GoI will have the option to retain additional subscription up to &#8377;2,000 crore against each security mentioned above. 3. The securities will be sold through Reserve Bank of India Mumbai Office, Fort, Mumbai &ndash; 400001. The sale will be subject to the terms and conditions spelt out in the &lsquo;Specific Notification' mentioned above and the General Notification F.No.4(2)&ndash;B(W&M)/2018, dated March 26, 2025 . 4. The a",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-14T19:15:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194",
+      "tags": [
+        "Trade Reporting",
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "7017D667-D11E-5CFD-B32A-B30DD8024A25",
+      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+      "summary": "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
+      "regulatorCode": "SEC",
+      "regulatorName": "Securities and Exchange Commission",
+      "region": "Americas",
+      "publicationDate": "2026-12-14T16:45:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "tags": [
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "773D9CEC-AB14-5664-85F7-F87E0E66AC73",
+      "title": "ECB selects design for new euro banknotes",
+      "summary": "European Central Bank published: ECB selects design for new euro banknotes",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-12-14T16:40:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "1660066D-AA38-507F-AC0E-BFA21D78F6BA",
+      "title": "CFTC Announces December 16 Launch Date for Semiweekly Publication of the COT Report",
+      "summary": "Commodity Futures Trading Commission published: CFTC Announces December 16 Launch Date for Semiweekly Publication of the COT Report",
+      "regulatorCode": "CFTC",
+      "regulatorName": "Commodity Futures Trading Commission",
+      "region": "Americas",
+      "publicationDate": "2026-12-14T15:42:10Z",
+      "documentType": "Report",
+      "impactScore": 5.0,
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9336-26",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "1C9415DE-E572-5A3D-91EF-3B03883237EB",
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "summary": "European Central Bank published: ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-12-14T15:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
     {
       "id": "F1C7439B-71C1-5591-B80F-C68E9A11AA8D",
       "title": "Money Market Operations as on December 13, 2026",
@@ -41,175 +456,18 @@
       "deadline": null
     },
     {
-      "id": "E739ACE7-D4ED-585B-8FD0-CEC1ADA3F765",
-      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 14, 2026",
-      "summary": "Tenor 14-day Notified Amount (in &#8377; crore) 50,000 Total amount of bids received (in &#8377; crore) 47,797 Amount allotted (in &#8377; crore) 47,797 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.02 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1713",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-14T10:30:00Z",
-      "documentType": "Publication",
-      "impactScore": 4.5,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64191",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "6048ED3B-96C0-5942-A7C1-3CE2380D344A",
-      "title": "Money Market Operations as on December 11, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,40,457.44 5.83 4.50-7.75 I. Call Money 12,124.17 5.89 4.80-5.95 II. Triparty Repo 5,26,065.15 5.82 5.43-6.00 III. Market Repo 1,92,683.62 5.83 4.50-6.05 IV. Repo in Corporate Bond 9,584.50 6.13 5.95-7.75 B. Term Segment I. Notice Money ** 439.65 5.78 5.45-5.95 II. Term Money @@ 328.00 - 6.01-6.85 III. Triparty Repo 285.00 5.94 5.90-6.10 IV. Market Repo 525.00 6.32 6.32-6.32 V. Repo in Corporate Bond 2,328.88 8.20 8.20-8.20 RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation (b",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-14T09:00:00Z",
-      "documentType": "Publication",
-      "impactScore": 5.9,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64190",
-      "tags": [
-        "Margin",
-        "Clearing Obligation",
-        "Trading Venues"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "9CFF9C7E-6FAC-57C8-A100-117B0E5B7D3B",
-      "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "summary": "Bank of Japan published: Japanese Government Bonds Held by the Bank of Japan",
-      "regulatorCode": "BOJ",
-      "regulatorName": "Bank of Japan",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-14T08:00:00Z",
+      "id": "43DFCF49-ADF4-52BB-B053-CB92E0BCA3A4",
+      "title": "FCA makes investment costs clearer and simpler",
+      "summary": "People will get clear information about the cost of investing to help them better compare options and invest more confidently. This is part of a simplification of the rules by the FCA. Firms will have more freedom over how they present information, so they can communicate in ways that work for their customers. This means people will have a better idea of the costs they pay upfront and over time, as well as any charges and interest rates that apply to cash they hold.Lucy Castledine, director of consumer investments at the FCA, said:'Investing shouldn’t be harder to understand than it needs to be. People should be able to see what they’re paying, compare their options, make informed decisions about their money and, ultimately, better navigate their financial lives. 'We’ve listened to feedback and cut complexity, while keeping the information and protections that matter for people – all whi",
+      "regulatorCode": "FCA",
+      "regulatorName": "Financial Conduct Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-14T09:34:00Z",
       "documentType": "Publication",
       "impactScore": 3.0,
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-makes-investment-costs-clearer-and-simpler",
       "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "496B588B-4B31-5E08-96C2-0BA1E26B0060",
-      "title": "FSB consults on metrics for a common global approach to monitoring nonbank leverage in sovereign bond markets",
-      "summary": "FSB proposes a common analytical approach for authorities to identify and monitor vulnerabilities and financial stability risks related to nonbank leveraged trading strategies in sovereign bond markets.",
-      "regulatorCode": "FSB",
-      "regulatorName": "Financial Stability Board",
-      "region": "International Bodies",
-      "publicationDate": "2026-12-14T06:00:01Z",
-      "documentType": "Consultation Paper",
-      "impactScore": 5.0,
-      "url": "https://www.fsb.org/2026/12/fsb-consults-on-metrics-for-a-common-global-approach-to-monitoring-nonbank-leverage-in-sovereign-bond-markets/",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "4E3A59BC-895A-53C1-8B93-527076EE63DF",
-      "title": "Nonbank Leveraged Trading Strategies in Sovereign Bond Markets: Metrics for Financial Stability Monitoring – Consultation report",
-      "summary": "FSB seeks feedback on its proposed metrics to help authorities identify and monitor vulnerabilities and financial stability risks related to nonbank leveraged trading strategies in sovereign bond markets.",
-      "regulatorCode": "FSB",
-      "regulatorName": "Financial Stability Board",
-      "region": "International Bodies",
-      "publicationDate": "2026-12-14T06:00:01Z",
-      "documentType": "Consultation Paper",
-      "impactScore": 6.5,
-      "url": "https://www.fsb.org/2026/12/nonbank-leveraged-trading-strategies-in-sovereign-bond-markets-metrics-for-financial-stability-monitoring-consultation-report/",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "AAD1BDFF-488C-5D36-B4CD-D1B7DA5EB677",
-      "title": "Annual general insurance institution-level statistics",
-      "summary": "Breadcrumb Home Statistical Publication Annual general insurance institution-level statistics General insurance Published 14 December 2026 Print On this page On this page APRA publishes annual general insurance institution-level statistics for general insurers (level 1), general insurance groups (level 2) and Lloyd’s Australia. These statistics relate to financial performance, position and capital adequacy. The annual general insurance institution-level statistics includes financial year-end information at an individual insurer and insurance group level as well as Lloyd’s Australia. Statistics relate to financial performance, position and capital adequacy. Annual general insurance institution-level statistics December 2023 to June 2026 The database presents the annual statistics in a database format. Annual general insurance institution-level statistics - December 2023 to June 2026 XLSX ",
-      "regulatorCode": "APRA",
-      "regulatorName": "Australian Prudential Regulation Authority",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-14T02:55:11Z",
-      "documentType": "Report",
-      "impactScore": 5.6,
-      "url": "https://www.apra.gov.au/news-and-publications/annual-general-insurance-institution-level-statistics",
-      "tags": [
-        "Trade Reporting",
-        "Capital Requirements"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "C413450D-1CF2-5D9B-A0C6-B15B9EF37F5A",
-      "title": "Bank of Japan Accounts (December 10)",
-      "summary": "Bank of Japan published: Bank of Japan Accounts (December 10)",
-      "regulatorCode": "BOJ",
-      "regulatorName": "Bank of Japan",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-14T01:00:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "E38622EB-4DDD-5D27-B5EB-959B35236094",
-      "title": "Annual private health insurance statistics",
-      "summary": "Breadcrumb Home Statistical Publication Annual private health insurance statistics Private health insurance Published 14 December 2026 Print On this page On this page APRA publishes statistics on the private health insurance industry on an annual basis. These statistics contains industry aggregate summaries as well as data at an individual insurer level relating to financial performance, position, membership and benefits. Annual private health insurance performance statistics Annual private health insurance performance statistics 2025-2026 The performance statistics contains data relating to financial performance and position at an individual insurer level. Annual private health insurance performance statistics database - 2025-2026 XLSX 503.75 KB ‧ 14 December 2026 The database presents the performance statistics in a database format. Annual private health insurance performance statistic",
-      "regulatorCode": "APRA",
-      "regulatorName": "Australian Prudential Regulation Authority",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-14T00:00:00Z",
-      "documentType": "Report",
-      "impactScore": 5.0,
-      "url": "https://www.apra.gov.au/news-and-publications/annual-private-health-insurance-statistics",
-      "tags": [
-        "Trade Reporting"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "9B6E58AE-1BA7-50C2-8FD4-93666C7313B6",
-      "title": "Tankan (Dec.): Summary and Outline",
-      "summary": "Bank of Japan published: Tankan (Dec.): Summary and Outline",
-      "regulatorCode": "BOJ",
-      "regulatorName": "Bank of Japan",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-13T23:50:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "3192E51B-46D2-57B1-802E-3AAED86340C1",
-      "title": "Life insurance institution-level statistics",
-      "summary": "Breadcrumb Home Statistical Publication Life insurance institution-level statistics Life insurance Published 14 December 2026 Print On this page On this page APRA publishes life insurance institution-level statistics, on a biannual basis. These statistics relate to financial performance, position and capital adequacy. The life insurance institution-level statistics includes financial year-end information at an individual insurer. Statistics contains data relating to financial performance, position and capital adequacy at total entity level, and also specific to investment linked and non-investment linked business. Life insurance institution-level statistics December 2023 to June 2026 The database presents the statistics in a database format. Life insurance institution-level statistics database - December 2023 to June 2026 XLSX 507.75 KB ‧ 14 December 2026 Supporting documents Life insura",
-      "regulatorCode": "APRA",
-      "regulatorName": "Australian Prudential Regulation Authority",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-13T22:40:03Z",
-      "documentType": "Report",
-      "impactScore": 5.6,
-      "url": "https://www.apra.gov.au/news-and-publications/life-insurance-institution-level-statistics",
-      "tags": [
-        "Trade Reporting",
-        "Capital Requirements"
+        "Market Conduct"
       ],
       "fullText": null,
       "deadline": null
