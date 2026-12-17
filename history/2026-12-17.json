@@ -1,7 +1,349 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T01:33:20Z",
+  "generatedAt": "2026-12-17T23:47:36Z",
   "publications": [
+    {
+      "id": "F3BCF9E8-5C1F-5EDD-91BF-01D1C8778B54",
+      "title": "Notice of Attachment of Demat Account and Mutual Fund Folio(s) 15934 of 2026 dated December 15, 2026 against Meenu Sharma [Defaulter] (PAN: KXYPS9957R) in the matter of Unregistered Investment Advisory Services by Meenu Sharma, Proprietor of Commodity Pandit: under Recovery Certificate No. 9326 of 2",
+      "summary": "Notice of Attachment of Demat Account and Mutual Fund Folio(s) 15934 of 2026 dated December 15, 2026 against Meenu Sharma [Defaulter] (PAN: KXYPS9957R) in the matter of Unregistered Investment Advisory Services by Meenu Sharma, Proprietor of Commodity Pandit: under Recovery Certificate No. 9326 of 2026.",
+      "regulatorCode": "SEBI",
+      "regulatorName": "Securities and Exchange Board of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-17T23:47:22Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15934-of-2026-dated-december-15-2026-against-meenu-sharma-defaulter-pan-kxyps9957r-in-the-matter-of-unregistered-investment-advisor-_106328.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "EBEC17EE-6CA4-5172-97F4-8302561C0050",
+      "title": "Notice of Attachment of Bank and Post Office Accounts 15933 of 2026 dated December 15, 2026 against Meenu Sharma [Defaulter] (PAN: KXYPS9957R) in the matter of Unregistered Investment Advisory Services by Meenu Sharma, Proprietor of Commodity Pandit: under Recovery Certificate No. 9326 of 2026.",
+      "summary": "Notice of Attachment of Bank and Post Office Accounts 15933 of 2026 dated December 15, 2026 against Meenu Sharma [Defaulter] (PAN: KXYPS9957R) in the matter of Unregistered Investment Advisory Services by Meenu Sharma, Proprietor of Commodity Pandit: under Recovery Certificate No. 9326 of 2026.",
+      "regulatorCode": "SEBI",
+      "regulatorName": "Securities and Exchange Board of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-17T23:47:22Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15933-of-2026-dated-december-15-2026-against-meenu-sharma-defaulter-pan-kxyps9957r-in-the-matter-of-unregistered-investment-advisory-service-_106324.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "DF564724-8CDD-57DD-9357-B9FC6ED8823A",
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "regulatorCode": "FRB",
+      "regulatorName": "Federal Reserve Board",
+      "region": "Americas",
+      "publicationDate": "2026-12-17T20:30:00Z",
+      "documentType": "Proposed Rule",
+      "impactScore": 4.7,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "CCEA23E6-006D-54EE-92F8-D503CCF44FE7",
+      "title": "CFTC Staff Removes Annual Affirmation Requirement from No-Action Position for Certain Commodity Pool Operators",
+      "summary": "Commodity Futures Trading Commission published: CFTC Staff Removes Annual Affirmation Requirement from No-Action Position for Certain Commodity Pool Operators",
+      "regulatorCode": "CFTC",
+      "regulatorName": "Commodity Futures Trading Commission",
+      "region": "Americas",
+      "publicationDate": "2026-12-17T17:50:35Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9338-26",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "F045E382-0FFF-5B66-A595-72401E578A4A",
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "regulatorCode": "FRB",
+      "regulatorName": "Federal Reserve Board",
+      "region": "Americas",
+      "publicationDate": "2026-12-17T16:00:00Z",
+      "documentType": "Enforcement Action",
+      "impactScore": 3.5,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "tags": [
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "6F86531E-F900-5C59-8942-6C903B0FE001",
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "regulatorCode": "FRB",
+      "regulatorName": "Federal Reserve Board",
+      "region": "Americas",
+      "publicationDate": "2026-12-17T16:00:00Z",
+      "documentType": "Enforcement Action",
+      "impactScore": 3.5,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "tags": [
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "F324D815-EFDA-53E8-9303-E0B21576E806",
+      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+      "summary": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
+      "regulatorCode": "BOE",
+      "regulatorName": "Bank of England / PRA",
+      "region": "Europe",
+      "publicationDate": "2026-12-17T15:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "CD6C95CF-51C6-5582-9792-0BF7ABE1DB42",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "summary": "European Central Bank published: Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-12-17T14:00:00Z",
+      "documentType": "Guidance",
+      "impactScore": 4.0,
+      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "BE5EB5A2-10A4-5BD5-ACEC-684F5D2746EA",
+      "title": "Monetary policy decisions",
+      "summary": "European Central Bank published: Monetary policy decisions",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-12-17T13:15:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "A8E922D7-C49F-539F-AA85-7AE5CE15DBB5",
+      "title": "OSFI maintains Domestic Stability Buffer at 3.0%",
+      "summary": "OSFI maintains Domestic Stability Buffer at 3.0% Pauline.Semaan@osfi-bsif.gc.ca Thu, 12/17/2026 - 08:00 Date December 17, 2026 Link /en/news/osfi-maintains-domestic-stability-buffer-30",
+      "regulatorCode": "OSFI",
+      "regulatorName": "Office of the Superintendent of Financial Institutions",
+      "region": "Americas",
+      "publicationDate": "2026-12-17T13:00:18Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.osfi-bsif.gc.ca/en/osfi-maintains-domestic-stability-buffer-30",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "153EAD7F-2ABC-59E6-A87D-C46DF7481341",
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "regulatorCode": "BOE",
+      "regulatorName": "Bank of England / PRA",
+      "region": "Europe",
+      "publicationDate": "2026-12-17T12:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "9B2BD376-486D-5106-8CD6-EF14246331F3",
+      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+      "summary": "Exchange of letters between the Governor and the Chancellor",
+      "regulatorCode": "BOE",
+      "regulatorName": "Bank of England / PRA",
+      "region": "Europe",
+      "publicationDate": "2026-12-17T12:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+      "tags": [
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "749AF0D6-4B7E-5325-83E0-F082E3FB6F90",
+      "title": "Monetary Policy Committee dates for 2028",
+      "summary": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
+      "regulatorCode": "BOE",
+      "regulatorName": "Bank of England / PRA",
+      "region": "Europe",
+      "publicationDate": "2026-12-17T12:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "D10D2338-FF28-5E62-8323-29C5C15A752B",
+      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 17, 2026",
+      "summary": "Tenor 14-day Notified Amount (in &#8377; crore) 75,000 Total amount of bids received (in &#8377; crore) 76,777 Amount allotted (in &#8377; crore) 75,004 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.02 Partial Allotment Percentage of bids received at cut off rate (%) 94.84 Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1731",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-17T11:20:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64209",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "94856F46-8D56-500E-AB8B-FCE447FA4844",
+      "title": "SFC shares latest data on Hong Kong’s 2026 markets",
+      "summary": "Securities and Futures Commission published: SFC shares latest data on Hong Kong’s 2026 markets",
+      "regulatorCode": "SFC",
+      "regulatorName": "Securities and Futures Commission",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-17T10:42:33Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR214",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "F41814B4-A4AB-54F7-9F71-5C1CA2221989",
+      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 17, 2026",
+      "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Thursday, December 17, 2026, as under: Sl. No. Notified Amount (&#8377; crore) Tenor (day) Window Timing Date of Reversal 1 75,000 14 10:30 AM to 11:00 AM December 31, 2026 (Thursday) 2. The operational guidelines for the auction will be same as given in Reserve Bank's Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1730",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-17T10:05:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "DEC12194-A462-5387-B9E9-4956B58F041F",
+      "title": "Making mortgages fit real lives, for all of life",
+      "summary": "For many people, their home will become one of their biggest assets. As they approach retirement, they should be able to understand their options for using some of that wealth, where it's right for them.Around 4 million older homeowner households don't have enough for a moderate standard of living in retirement, according to our estimates. We predict this could rise to 4.85 million by 2040. Meanwhile, households of over-55s hold more than £3 trillion in housing wealth. For some, this wealth could help support a more secure and comfortable retirement.But making sense of the available options and deciding what's right for you isn’t always easy. Understanding of specialist later life mortgage products (lifetime and retirement interest-only mortgages) is low, and people may not consider them as part of a wider retirement plan.We want that to change.Making housing wealth work harder in later ",
+      "regulatorCode": "FCA",
+      "regulatorName": "Financial Conduct Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-17T09:06:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.fca.org.uk/news/blogs/making-mortgages-fit-real-lives-all-life",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "0601D32F-12B3-52D8-99B7-EDC2B215CEE3",
+      "title": "FCA confirms changes to help widen access to home ownership",
+      "summary": "Lenders will have more flexibility to help first time buyers, older borrowers and the self-employed get on the housing ladder, as part of a raft of changes confirmed by the FCA. The regulator is making 6 changes to widen access to mortgages. It will:Make it easier for interest-only borrowers to show how they plan to repay the mortgage.Give lenders more flexibility on how they assess joint applications for retirement interest-only mortgages.Remind lenders of flexibility over repayment schedules, which could help people, such as first-time buyers and the self-employed, that have variable incomes or who aren’t paid monthly.Make it easier for firms to lend to people with a mortgage or income in foreign currency, such as people working in the Republic of Ireland.Clarify that previous credit issues shouldn't automatically prevent someone from being considered for a mortgage.Allow longer terms ",
+      "regulatorCode": "FCA",
+      "regulatorName": "Financial Conduct Authority",
+      "region": "Europe",
+      "publicationDate": "2026-12-17T09:06:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
+      "tags": [
+        "Trade Reporting"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "22CD2724-35E2-53FA-B767-6B79FA5856DA",
+      "title": "Money Market Operations as on December 16, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,22,002.23 6.02 4.80-6.50 I. Call Money 16,684.68 6.02 4.80-6.15 II. Triparty Repo 5,12,299.35 6.01 5.76-6.50 III. Market Repo 1,83,366.40 6.03 5.00-6.25 IV. Repo in Corporate Bond 9,651.80 6.20 6.15-6.40 B. Term Segment I. Notice Money ** 143.85 5.89 5.65-6.05 II. Term Money @@ 1,878.70 - 6.10-7.10 III. Triparty Repo 2,207.60 6.08 5.85-6.20 IV. Market Repo 994.17 6.23 5.75-6.32 V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation Wed, 16/12/20",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-17T09:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 5.9,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64207",
+      "tags": [
+        "Margin",
+        "Clearing Obligation",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "FAF2A93C-C616-533B-AB5C-5F20B4962C7C",
+      "title": "Developments in Real Exports and Real Imports",
+      "summary": "Bank of Japan published: Developments in Real Exports and Real Imports",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-17T07:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
     {
       "id": "2694539D-F029-548B-869F-B73706AA2568",
       "title": "ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority",
@@ -40,6 +382,40 @@
       "deadline": null
     },
     {
+      "id": "8B238E8E-45D2-5E34-8130-91A437715670",
+      "title": "What's in a name? Defining private credit",
+      "summary": "Private credit has no commonly agreed definition. Each definition covers different borrowers, vehicles and investors, leading to estimates of private credit’s size ranging from $2 trillion to $40 trillion.",
+      "regulatorCode": "BIS",
+      "regulatorName": "Bank for International Settlements (BCBS / CPMI / IOSCO joint output)",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-17T00:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.5,
+      "url": "https://www.bis.org/publications/bulletin-144-whats-name-defining-private-credit",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "4514BC98-DF27-52E7-AA42-AC08795F1B76",
+      "title": "Africa’s domestic debt markets: costs, maturities and responses to shocks",
+      "summary": "African public debt has undergone a structural shift over the past two decades. Drawing on the African Debt Database, this paper documents how this change in debt structure has reconfigured sovereign risk.",
+      "regulatorCode": "BIS",
+      "regulatorName": "Bank for International Settlements (BCBS / CPMI / IOSCO joint output)",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-17T00:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.5,
+      "url": "https://www.bis.org/publications/paper-178-africas-domestic-debt-markets-costs-maturities-and-responses-shocks",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
       "id": "24784357-0287-5B66-8108-B92E4C954459",
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
       "summary": "Bank of Japan published: Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
@@ -52,182 +428,6 @@
       "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "tags": [
         "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "185A7989-CE9A-53F7-8935-717C412931A3",
-      "title": "Conversion/Switch of Government of India Dated Securities",
-      "summary": "Government of India undertakes conversion/switch operations with market participants as well as with the Reserve Bank with the objective of smoothening its liability profile as well as for market development. As part of these operations, Government has undertaken conversion/switch transactions with the Reserve Bank on December 16, 2026 (settlement on December 17, 2026). The transactions involved Government buying back securities maturing in FY 2027-28 from the Reserve Bank and issuing a security for equivalent market value using Financial Benchmarks India Pvt Ltd. (FBIL) prices as on December 15, 2026, as per the details given below: Security bought back by the Government from RBI Amount (Face Value) (&#8377; crore) Price of the security bought back by Government (&#8377;) Security issued by the Government to RBI Amount (Face Value) (&#8377; crore) Price of the security issued by Governm",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-16T17:40:00Z",
-      "documentType": "Publication",
-      "impactScore": 4.5,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
-      "tags": [
-        "Benchmarks",
-        "Market Conduct"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "C142923F-43D2-55B6-A32C-B88DC6CEF9AC",
-      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
-      "summary": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
-      "regulatorCode": "SEC",
-      "regulatorName": "Securities and Exchange Commission",
-      "region": "Americas",
-      "publicationDate": "2026-12-16T14:30:24Z",
-      "documentType": "Report",
-      "impactScore": 5.0,
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
-      "tags": [
-        "Trade Reporting",
-        "Trading Venues",
-        "Market Conduct"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "00CADA99-D1C3-57A3-81E0-493C65281C0B",
-      "title": "Index-linked Treasury Stock",
-      "summary": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
-      "regulatorCode": "BOE",
-      "regulatorName": "Bank of England / PRA",
-      "region": "Europe",
-      "publicationDate": "2026-12-16T14:30:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "B6995893-3AD9-5A04-8B92-6A5200BBC4DD",
-      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 16, 2026",
-      "summary": "Tenor 14-day Notified Amount (in &#8377; crore) 2,00,000 Total amount of bids received (in &#8377; crore) 1,83,708 Amount allotted (in &#8377; crore) 1,83,708 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.02 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1725",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-16T10:30:00Z",
-      "documentType": "Publication",
-      "impactScore": 4.5,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64203",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "8CE21B8E-419D-53B9-9D5B-621D6218A181",
-      "title": "Announcement of the publication of the Governor's interview transcript",
-      "summary": "Statement from the Bank of England",
-      "regulatorCode": "BOE",
-      "regulatorName": "Bank of England / PRA",
-      "region": "Europe",
-      "publicationDate": "2026-12-16T10:00:00Z",
-      "documentType": "Statement",
-      "impactScore": 3.0,
-      "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "46A61568-F729-5F30-98A5-358D42AC6DC7",
-      "title": "ESMA strengthens risk-based supervision to support simplification across the EU",
-      "summary": "ESMA strengthens risk-based supervision to support simplification across the EU 16 December 2026 Simplification and Burden Reduction Supervision The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, continues to implement risk-based supervision to make supervision across the EU more focused, efficient and proportionate. Under ESMA’s Simplification and Burden Reduction agenda , this work helps supervisory authorities focus their attention and resources on the risks that pose the greatest threat to investors, orderly markets and financial stability. This approach enables supervisors to become more agile and adaptable, shifting their focus to changing risks amid current uncertainties and rapid technological developments, while preserving the effectiveness and quality of supervision. Turning principles into practice Building on the common ",
-      "regulatorCode": "ESMA",
-      "regulatorName": "European Securities and Markets Authority",
-      "region": "Europe",
-      "publicationDate": "2026-12-16T09:18:09Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu",
-      "tags": [
-        "Trading Venues"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "42AEAC4A-FE86-5798-B13D-EEC23D764733",
-      "title": "Money Market Operations as on December 15, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,42,939.55 6.07 4.75-6.75 I. Call Money 15,626.87 6.04 4.80-6.35 II. Triparty Repo 5,19,705.00 6.08 5.86-6.70 III. Market Repo 1,97,952.08 6.03 4.75-6.50 IV. Repo in Corporate Bond 9,655.60 6.13 6.00-6.75 B. Term Segment I. Notice Money ** 113.50 5.78 5.55-5.90 II. Term Money @@ 1,659.75 - 6.40-8.65 III. Triparty Repo 1,030.00 6.19 6.05-6.30 IV. Market Repo 2,050.35 6.28 6.25-6.32 V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation (b) Reverse",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-16T09:00:00Z",
-      "documentType": "Publication",
-      "impactScore": 5.9,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202",
-      "tags": [
-        "Margin",
-        "Clearing Obligation",
-        "Trading Venues"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "69D43924-95B6-5403-8337-8E798FE1D416",
-      "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "summary": "Bank of Japan published: BOJ Current Account Balances by Sector (Nov.)",
-      "regulatorCode": "BOJ",
-      "regulatorName": "Bank of Japan",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-16T08:00:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "178D1E21-ED0A-53F6-990E-9058A5B10BA9",
-      "title": "Annual superannuation bulletin",
-      "summary": "Breadcrumb Home Statistical Publication Annual superannuation bulletin Superannuation Published 16 December 2026 Print On this page On this page The annual superannuation bulletin provides an overview of the superannuation industry, and is published on an annual basis. These statistics contains information on funds and membership profile, key financial performance metrics, financial position, fees and expenses. Annual superannuation bulletin - highlights The highlights provide an overall view of industry performance and insights into observed trends. Annual superannuation bulletin June 2015 to June 2026 - Superannuation entities XLSX 769.46 KB ‧ 16 December 2026 Annual superannuation bulletin - superannuation fund expenditure XLSX 204.83 KB ‧ 16 December 2026 The database versions below include additional back-series data for this publication, while the Excel version provides statistics ",
-      "regulatorCode": "APRA",
-      "regulatorName": "Australian Prudential Regulation Authority",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-16T03:07:34Z",
-      "documentType": "Report",
-      "impactScore": 5.0,
-      "url": "https://www.apra.gov.au/news-and-publications/annual-superannuation-bulletin",
-      "tags": [
-        "Trade Reporting",
-        "Market Conduct"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "B545FC80-4416-517A-A830-10EC7911E7F7",
-      "title": "Annual MySuper statistics",
-      "summary": "Breadcrumb Home Statistical Publication Annual MySuper statistics Superannuation Published 16 December 2026 Print On this page On this page APRA publishes statistics on individual MySuper products, on an annual basis. These statistics contains information on profile and structure, financial performance, fees and membership for all MySuper products. Annual MySuper statistics June 2026 XLSX 574.49 KB ‧ 16 December 2026 The annual MySuper statistics contains detailed profile and performance data for individual MySuper products. Statistics presented are specific to the financial year-end of the superannuation fund. Annual MySuper statistics backseries June 2014 to June 2026 XLSX 3.09 MB ‧ 16 December 2026 The MySuper statistics backseries contains historical data presented on an annual basis. Supporting documents Annual MySuper Statistics Glossary PDF 185.33 KB ‧ 30 June 2018 Next release To",
-      "regulatorCode": "APRA",
-      "regulatorName": "Australian Prudential Regulation Authority",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-16T03:02:17Z",
-      "documentType": "Report",
-      "impactScore": 5.0,
-      "url": "https://www.apra.gov.au/news-and-publications/annual-mysuper-statistics",
-      "tags": [
-        "Trade Reporting"
       ],
       "fullText": null,
       "deadline": null
