@@ -1,40 +1,5 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T23:21:57Z",
-  "publications": [
-    {
-      "id": "A7129244-6605-520D-A230-41D083FE58AF",
-      "title": "ESMA consults on strengthening CSD default management",
-      "summary": "ESMA consults on strengthening CSD default management 18 December 2026 Post Trading The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has launched a consultation on proposed revisions to its guidelines on central securities depository (CSD) participant default rules and procedures under the Central Securities Depositories Regulation (CSDR). Default management procedures are an important safeguard for the resilience of EU securities markets. They help CSDs respond to a participant default in a predictable way, limiting potential disruptions to securities settlement. In the review, ESMA proposes to clarify the circumstances that may constitute a participant default, improve notification and communication arrangements, and strengthen the testing of default procedures, with an aim to ensure that CSDs have clear, effective and proportio",
-      "regulatorCode": "ESMA",
-      "regulatorName": "European Securities and Markets Authority",
-      "region": "Europe",
-      "publicationDate": "2026-12-18T23:50:27Z",
-      "documentType": "Consultation Paper",
-      "impactScore": 4.5,
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management",
-      "tags": [
-        "Market Conduct"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "EEE12BE8-7DD6-5F82-B780-5CA47C610137",
-      "title": "New Q&As available",
-      "summary": "New Q&As available 18 December 2026 MiFID - Secondary Markets Trade Repositories The European Securities and Markets Authority (ESMA), the EU's securities markets regulator, has published or updated the following questions and answer: European Market Infrastructure Regulation (EMIR) FIRDS fields 8 to 11 (1700) EMIR Trade Repositories access to authorities under points (r) and (t) of Article 81(3) (3004) EMIR reporting to TRs: how to report fields 2.14 and 2.18 of Table 2 of COMMISSION DELEGATED REGULATION (EU) 2022/1855 when ISIN is not available (3120) Deleted Q&As Markets in Financial Instruments Regulation (MiFIR) - Secondary Markets Transparency - fees (1553) Transparency - data (pre- and/or post-trade data) available free of charge 15 minutes after publication (1554) Questions and Answers section",
-      "regulatorCode": "ESMA",
-      "regulatorName": "European Securities and Markets Authority",
-      "region": "Europe",
-      "publicationDate": "2026-12-18T23:50:27Z",
-      "documentType": "Guidance",
-      "impactScore": 6.1,
-      "url": "https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28",
-      "tags": [
-        "Trade Reporting"
-      ],
-      "fullText": null,
-      "deadline": null
-    }
-  ]
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T23:49:29Z",
+  "publications": []
 }
