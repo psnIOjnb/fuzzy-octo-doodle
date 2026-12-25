@@ -1,7 +1,112 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T00:41:20Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T00:36:16Z",
   "publications": [
+    {
+      "id": "B833D88C-7ED4-576F-911C-189C40207E3D",
+      "title": "RBI Bulletin – December 2026",
+      "summary": "Today, the Reserve Bank released the December 2026 issue of its monthly Bulletin. The Bulletin includes three speeches, four articles and current statistics. The four articles are: I. State of the Economy; II. Monetary Indicators and Their Information Content for Policy: Evidence from Pre- and Post-FIT Regimes; III. Government Finances 2026-27: A Half-Yearly Review; and IV. Complaint Typologies: Insights from the RBI Ombudsman Scheme. I. State of the Economy The global economy sustained its expansion in a challenging macroeconomic environment. The global conditions have since improved with a decline in oil prices and favourable geopolitical developments. However, there are emerging sources of risks. Broad-based inflationary pressures have prompted major central banks to tighten monetary policy in November and December. Global liquidity is tightening, leading to higher borrowing costs, wh",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-24T18:20:00Z",
+      "documentType": "Report",
+      "impactScore": 5.6,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+      "tags": [
+        "Trade Reporting",
+        "Capital Requirements"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "7F82D599-341F-5AC4-BA94-5F73C7AC38BD",
+      "title": "ISDA-Actrix US Treasury Repo Market Clearing Indicators November 2026",
+      "summary": "The ISDA-Actrix US Treasury Repo Market Clearing Indicators illustrate central clearing adoption in the US... Read more ISDA-Actrix US Treasury Repo Market Clearing Indicators November 2026",
+      "regulatorCode": "ISDA",
+      "regulatorName": "International Swaps and Derivatives Association",
+      "region": "International Bodies",
+      "publicationDate": "2026-12-24T10:17:11Z",
+      "documentType": "Publication",
+      "impactScore": 5.6,
+      "url": "https://www.isda.org/2026/12/24/isda-actrix-us-treasury-repo-market-clearing-indicators-november-2026/",
+      "tags": [
+        "Clearing Obligation"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "7E9C9A17-CDCC-50B7-99D8-5D190EA05115",
+      "title": "Money Market Operations as on December 23, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,88,862.41 6.03 4.80-8.25 I. Call Money 13,564.58 6.15 4.80-6.30 II. Triparty Repo 4,91,382.25 6.00 5.60-6.17 III. Market Repo 1,75,167.38 6.08 5.00-6.25 IV. Repo in Corporate Bond 8,748.20 7.02 6.70-8.25 B. Term Segment I. Notice Money ** 352.00 6.40 5.55-7.25 II. Term Money @@ 125.00 - 6.10-6.95 III. Triparty Repo 1,578.60 6.02 5.85-6.15 IV. Market Repo 672.36 6.29 6.20-6.35 V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation Wed, 23/12/2026",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-24T09:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 5.9,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
+      "tags": [
+        "Margin",
+        "Clearing Obligation",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "CF5B4486-5AB5-5A43-805E-286B04C1C4FD",
+      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "summary": "European Central Bank published: Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "regulatorCode": "ECB",
+      "regulatorName": "European Central Bank",
+      "region": "Europe",
+      "publicationDate": "2026-12-24T07:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "38492FC0-6026-5EBB-AA35-E30EDEC50F18",
+      "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
+      "summary": "Bank of Japan published: Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-24T07:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "2B71F43B-24CE-5F16-B95E-81B720DE4478",
+      "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
+      "summary": "Bank of Japan published: Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-24T03:47:00Z",
+      "documentType": "Speech",
+      "impactScore": 1.5,
+      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
     {
       "id": "81B1DC90-2101-55C7-A0EF-51868C5D7FC7",
       "title": "ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close",
@@ -34,229 +139,6 @@
       "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
       "tags": [
         "Clearing Obligation"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "A0A6629C-7B62-5D54-B73A-4DE771FD2B4F",
-      "title": "Services Producer Price Index (Nov.)",
-      "summary": "Bank of Japan published: Services Producer Price Index (Nov.)",
-      "regulatorCode": "BOJ",
-      "regulatorName": "Bank of Japan",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-23T23:50:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "4532F4AD-A9BA-57EB-A94E-1E413CF6963C",
-      "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
-      "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
-      "regulatorCode": "BOE",
-      "regulatorName": "Bank of England / PRA",
-      "region": "Europe",
-      "publicationDate": "2026-12-23T14:00:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
-      "tags": [
-        "Trade Reporting"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "9A99F3AA-4E14-5380-9F33-BD4A210AB262",
-      "title": "EUR Swaptions – December 24 and 31, 2026 Exercise Dates",
-      "summary": "ISDA has published guidance on euro swaption exercises on December 24 and December 31, 2026,... Read more EUR Swaptions – December 24 and 31, 2026 Exercise Dates",
-      "regulatorCode": "ISDA",
-      "regulatorName": "International Swaps and Derivatives Association",
-      "region": "International Bodies",
-      "publicationDate": "2026-12-23T13:36:21Z",
-      "documentType": "Publication",
-      "impactScore": 5.5,
-      "url": "https://www.isda.org/2026/12/23/eur-swaptions-december-24-and-31-2026-exercise-dates/",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "12A55D6A-4C69-5974-A3BB-9E39E5CEA170",
-      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
-      "summary": "Tenor 1-day Notified Amount (in &#8377; crore) 50,000 Total amount of bids received (in &#8377; crore) 14,615 Amount allotted (in &#8377; crore) 14,615 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1766",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-23T12:00:00Z",
-      "documentType": "Publication",
-      "impactScore": 4.5,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "8CA3F98B-3940-5C4C-9C6C-6506911618CA",
-      "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
-      "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a second Variable Rate Repo (VRR) auction on Wednesday, December 23, 2026, as under: Sl. No. Notified Amount (&#8377; crore) Tenor (day) Window Timing Date of Reversal 1 50,000 1 11:15 AM to 11:45 AM December 24, 2026 (Thursday) 2. The operational guidelines for the auction will be same as given in Reserve Bank's Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1764",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-23T11:05:00Z",
-      "documentType": "Publication",
-      "impactScore": 4.5,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "6C4C5733-59A4-5BD6-8488-A5938B673BCD",
-      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 23, 2026",
-      "summary": "Tenor 14-day Notified Amount (in &#8377; crore) 50,000 Total amount of bids received (in &#8377; crore) 45,590 Amount allotted (in &#8377; crore) 45,590 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1763",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-23T10:20:00Z",
-      "documentType": "Publication",
-      "impactScore": 4.5,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "50C25D3A-5E3B-50FB-B62B-453844A06F03",
-      "title": "FCA opens investigation into Own Gold Global Limited",
-      "summary": "The FCA is investigating Own Gold Global Limited, which has been offering loan note investments. A loan note or mini-bond usually involves lending money to a company for a set period in return for interest.The investigation covers 3 areas:Carrying out regulated activities without authorisation. Inviting or inducing people to take part in investment activity without authorisation or exemption.Making misleading statements.The investigation is ongoing. The FCA has not yet reached any conclusions. It should not be assumed that any rules were broken or that any offence was committed.Have you invested with Own Gold Global Limited?The FCA wants to hear from anyone who invested with Own Gold Global Limited or has information that could help the investigation. Investors and anyone with any information can email StarflowerConsumers@fca.org.uk.Notes to editorsThe FCA’s restrictions on marketing spe",
-      "regulatorCode": "FCA",
-      "regulatorName": "Financial Conduct Authority",
-      "region": "Europe",
-      "publicationDate": "2026-12-23T10:11:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://www.fca.org.uk/news/press-releases/fca-opens-investigation-own-gold-global-limited",
-      "tags": [
-        "Market Conduct"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "89022477-9D9E-597A-9765-B528C1E1C98F",
-      "title": "Episode 61: Predicting the Future",
-      "summary": "Following the US midterm elections, what approach will the Democrat-led Congress take to the regulation... Read more Episode 61: Predicting the Future",
-      "regulatorCode": "ISDA",
-      "regulatorName": "International Swaps and Derivatives Association",
-      "region": "International Bodies",
-      "publicationDate": "2026-12-23T10:07:17Z",
-      "documentType": "Publication",
-      "impactScore": 3.5,
-      "url": "https://www.isda.org/2026/12/23/episode-61-predicting-the-future/",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "3D1F73E6-545E-5D17-9700-F1358E8EB6F0",
-      "title": "Money Market Operations as on December 22, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,05,688.50 6.03 1.00-8.25 I. Call Money 14,545.18 6.07 4.80-6.35 II. Triparty Repo 4,92,595.25 6.02 5.89-6.30 III. Market Repo 1,88,306.27 6.03 1.00-6.30 IV. Repo in Corporate Bond 10,241.80 6.27 6.54-8.25 B. Term Segment I. Notice Money ** 314.50 5.97 5.40-6.10 II. Term Money @@ 1,104.00 - 6.60-9.20 III. Triparty Repo 739.00 6.14 6.00-6.20 IV. Market Repo 1,155.57 6.10 6.00-6.35 V. Repo in Corporate Bond 150.00 8.25 8.25-8.25 RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-23T09:00:00Z",
-      "documentType": "Publication",
-      "impactScore": 5.9,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240",
-      "tags": [
-        "Margin",
-        "Clearing Obligation",
-        "Trading Venues"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "2BA334B4-0EEC-5454-86FE-D8A59D03B98D",
-      "title": "Circular on examination requirements for licensed individuals engaging in virtual asset-related activities",
-      "summary": "Securities and Futures Commission published: Circular on examination requirements for licensed individuals engaging in virtual asset-related activities",
-      "regulatorCode": "SFC",
-      "regulatorName": "Securities and Futures Commission",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-23T08:36:14Z",
-      "documentType": "Guidance",
-      "impactScore": 4.0,
-      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC76",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "5F1D6A23-9BC9-5D8F-9752-38A122BCF82D",
-      "title": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation",
-      "summary": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation 22 December 2026 Board of Appeal The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA, the ESAs) has dismissed an appeal brought by InterXion HeadQuarters B.V. (‘InterXion’ – part of Digital Realty Group), acting on behalf of itself and its subsidiaries (DLR). This is the first case where a joint ESAs decision is challenged and reviewed by the Board of Appeal. The appeal concerned the ESAs’ decision of 11 November 2025 to designate InterXion as a critical ICT third-party service provider for financial entities in the EU, under the Digital Operational Resilience Act (DORA). InterXion challenged its designation on several grounds, including the classification of its data centre and colocation services as ICT services under DORA, the information used to",
-      "regulatorCode": "ESMA",
-      "regulatorName": "European Securities and Markets Authority",
-      "region": "Europe",
-      "publicationDate": "2026-12-23T00:39:59Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "4019DEC2-26BD-5E74-B996-54EBAC9F4836",
-      "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "summary": "Bank of Japan published: Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "regulatorCode": "BOJ",
-      "regulatorName": "Bank of Japan",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-22T23:50:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "7907BF4D-D4B2-5745-BBBB-44F6F46F599C",
-      "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
-      "summary": "Bank of Japan published: Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
-      "regulatorCode": "BOJ",
-      "regulatorName": "Bank of Japan",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-22T23:50:00Z",
-      "documentType": "Report",
-      "impactScore": 3.5,
-      "url": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
-      "tags": [
-        "General"
       ],
       "fullText": null,
       "deadline": null
