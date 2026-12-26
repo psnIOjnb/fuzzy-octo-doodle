@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T00:28:11Z",
+  "publications": [
+    {
+      "id": "69AB753A-908A-5DC0-A082-94E9CD3F37C7",
+      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+      "summary": "1. Reserve Bank of India - Liabilities and Assets* (&#8377; Crore) Item 2025 2026 Variation Dec. 19 Dec. 11 Dec. 18 Week Year 1 2 3 4 5 4 Loans and Advances 4.1 Central Government 0 0 0 0 0 4.2 State Governments 32271 24075 21238 -2837 -11032 * Data are provisional; difference, if any, is due to rounding off. 2. Foreign Exchange Reserves* Item As on December 18, 2026 Variation over Week End-March 2026 Year &#8377; Cr. US$ Mn. &#8377; Cr. US$ Mn. &#8377; Cr. US$ Mn. &#8377; Cr. US$ Mn. 1 2 3 4 5 6 7 8 1 Total Reserves 6471516 700869 -18716 -1173 -82345 9762 275161 7551 1.1 Foreign Currency Assets # 5398198 584629 2025 920 160831 32347 398769 25202 1.2 Gold 861390 93289 -20350 -2089 -232919 -22106 -124902 -17075 1.3 SDRs 168275 18224 -1432 -133 -8315 -397 770 -519 1.4 Reserve Position in the IMF 43653 4726 1041 129 -1942 -82 524 -56 * Difference, if any, is due to rounding off. # Excludes ",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-25T17:00:00Z",
+      "documentType": "Report",
+      "impactScore": 6.3,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+      "tags": [
+        "Margin",
+        "Trade Reporting",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "176DE147-5230-5C71-82AE-4179C714B3CD",
+      "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
+      "summary": "Bank of Japan published: Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-25T08:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "D4ECE4C6-8B8D-54A8-BD81-51C8F3066665",
+      "title": "Liquidity Indicators in the JGB Markets (November)",
+      "summary": "Bank of Japan published: Liquidity Indicators in the JGB Markets (November)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-25T07:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    }
+  ]
+}

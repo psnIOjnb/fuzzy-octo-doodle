@@ -1,89 +1,37 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T00:36:16Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T00:28:11Z",
   "publications": [
     {
-      "id": "B833D88C-7ED4-576F-911C-189C40207E3D",
-      "title": "RBI Bulletin – December 2026",
-      "summary": "Today, the Reserve Bank released the December 2026 issue of its monthly Bulletin. The Bulletin includes three speeches, four articles and current statistics. The four articles are: I. State of the Economy; II. Monetary Indicators and Their Information Content for Policy: Evidence from Pre- and Post-FIT Regimes; III. Government Finances 2026-27: A Half-Yearly Review; and IV. Complaint Typologies: Insights from the RBI Ombudsman Scheme. I. State of the Economy The global economy sustained its expansion in a challenging macroeconomic environment. The global conditions have since improved with a decline in oil prices and favourable geopolitical developments. However, there are emerging sources of risks. Broad-based inflationary pressures have prompted major central banks to tighten monetary policy in November and December. Global liquidity is tightening, leading to higher borrowing costs, wh",
+      "id": "69AB753A-908A-5DC0-A082-94E9CD3F37C7",
+      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+      "summary": "1. Reserve Bank of India - Liabilities and Assets* (&#8377; Crore) Item 2025 2026 Variation Dec. 19 Dec. 11 Dec. 18 Week Year 1 2 3 4 5 4 Loans and Advances 4.1 Central Government 0 0 0 0 0 4.2 State Governments 32271 24075 21238 -2837 -11032 * Data are provisional; difference, if any, is due to rounding off. 2. Foreign Exchange Reserves* Item As on December 18, 2026 Variation over Week End-March 2026 Year &#8377; Cr. US$ Mn. &#8377; Cr. US$ Mn. &#8377; Cr. US$ Mn. &#8377; Cr. US$ Mn. 1 2 3 4 5 6 7 8 1 Total Reserves 6471516 700869 -18716 -1173 -82345 9762 275161 7551 1.1 Foreign Currency Assets # 5398198 584629 2025 920 160831 32347 398769 25202 1.2 Gold 861390 93289 -20350 -2089 -232919 -22106 -124902 -17075 1.3 SDRs 168275 18224 -1432 -133 -8315 -397 770 -519 1.4 Reserve Position in the IMF 43653 4726 1041 129 -1942 -82 524 -56 * Difference, if any, is due to rounding off. # Excludes ",
       "regulatorCode": "RBI",
       "regulatorName": "Reserve Bank of India",
       "region": "Asia-Pacific",
-      "publicationDate": "2026-12-24T18:20:00Z",
+      "publicationDate": "2026-12-25T17:00:00Z",
       "documentType": "Report",
-      "impactScore": 5.6,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
-      "tags": [
-        "Trade Reporting",
-        "Capital Requirements"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "7F82D599-341F-5AC4-BA94-5F73C7AC38BD",
-      "title": "ISDA-Actrix US Treasury Repo Market Clearing Indicators November 2026",
-      "summary": "The ISDA-Actrix US Treasury Repo Market Clearing Indicators illustrate central clearing adoption in the US... Read more ISDA-Actrix US Treasury Repo Market Clearing Indicators November 2026",
-      "regulatorCode": "ISDA",
-      "regulatorName": "International Swaps and Derivatives Association",
-      "region": "International Bodies",
-      "publicationDate": "2026-12-24T10:17:11Z",
-      "documentType": "Publication",
-      "impactScore": 5.6,
-      "url": "https://www.isda.org/2026/12/24/isda-actrix-us-treasury-repo-market-clearing-indicators-november-2026/",
-      "tags": [
-        "Clearing Obligation"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "7E9C9A17-CDCC-50B7-99D8-5D190EA05115",
-      "title": "Money Market Operations as on December 23, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,88,862.41 6.03 4.80-8.25 I. Call Money 13,564.58 6.15 4.80-6.30 II. Triparty Repo 4,91,382.25 6.00 5.60-6.17 III. Market Repo 1,75,167.38 6.08 5.00-6.25 IV. Repo in Corporate Bond 8,748.20 7.02 6.70-8.25 B. Term Segment I. Notice Money ** 352.00 6.40 5.55-7.25 II. Term Money @@ 125.00 - 6.10-6.95 III. Triparty Repo 1,578.60 6.02 5.85-6.15 IV. Market Repo 672.36 6.29 6.20-6.35 V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation Wed, 23/12/2026",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-24T09:00:00Z",
-      "documentType": "Publication",
-      "impactScore": 5.9,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
+      "impactScore": 6.3,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
       "tags": [
         "Margin",
-        "Clearing Obligation",
+        "Trade Reporting",
         "Trading Venues"
       ],
       "fullText": null,
       "deadline": null
     },
     {
-      "id": "CF5B4486-5AB5-5A43-805E-286B04C1C4FD",
-      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-      "summary": "European Central Bank published: Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-      "regulatorCode": "ECB",
-      "regulatorName": "European Central Bank",
-      "region": "Europe",
-      "publicationDate": "2026-12-24T07:00:00Z",
-      "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "38492FC0-6026-5EBB-AA35-E30EDEC50F18",
-      "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-      "summary": "Bank of Japan published: Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
+      "id": "176DE147-5230-5C71-82AE-4179C714B3CD",
+      "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
+      "summary": "Bank of Japan published: Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
       "regulatorCode": "BOJ",
       "regulatorName": "Bank of Japan",
       "region": "Asia-Pacific",
-      "publicationDate": "2026-12-24T07:00:00Z",
+      "publicationDate": "2026-12-25T08:00:00Z",
       "documentType": "Publication",
       "impactScore": 3.0,
-      "url": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
       "tags": [
         "General"
       ],
@@ -91,54 +39,18 @@
       "deadline": null
     },
     {
-      "id": "2B71F43B-24CE-5F16-B95E-81B720DE4478",
-      "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
-      "summary": "Bank of Japan published: Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
+      "id": "D4ECE4C6-8B8D-54A8-BD81-51C8F3066665",
+      "title": "Liquidity Indicators in the JGB Markets (November)",
+      "summary": "Bank of Japan published: Liquidity Indicators in the JGB Markets (November)",
       "regulatorCode": "BOJ",
       "regulatorName": "Bank of Japan",
       "region": "Asia-Pacific",
-      "publicationDate": "2026-12-24T03:47:00Z",
-      "documentType": "Speech",
-      "impactScore": 1.5,
-      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+      "publicationDate": "2026-12-25T07:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
       "tags": [
         "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "81B1DC90-2101-55C7-A0EF-51868C5D7FC7",
-      "title": "ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close",
-      "summary": "ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close 23 December 2026 ESMA newsletter The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published today the latest edition of its Spotlight on Markets newsletter , covering key activities and publications from November and December 2026. This edition opens with a seasonal message from ESMA and highlights the appointment of Jimmy Kvarnström as ESMA’s Vice-Chair . Mr Kvarnström, Executive Director of Markets at the Swedish Financial Supervisory Authority, began his two-and-a-half-year term on 16 December 2026. Top news highlights include the authorisation of fairCT as the Consolidated Tape Provider for bonds , marking an important step towards more efficient and integrated EU capital markets; ESMA’s work to strengthen risk-based supervision , supporting simplificatio",
-      "regulatorCode": "ESMA",
-      "regulatorName": "European Securities and Markets Authority",
-      "region": "Europe",
-      "publicationDate": "2026-12-24T00:41:09Z",
-      "documentType": "Publication",
-      "impactScore": 5.1,
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esmas-latest-spotlight-markets-newsletter-brings-2026-close",
-      "tags": [
-        "Trade Reporting",
-        "Capital Requirements",
-        "Crypto Derivatives"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "6D316563-8B20-5651-8A00-1FB010F4FF64",
-      "title": "Framework for deployment of funds by Clearing Corporations",
-      "summary": "Framework for deployment of funds by Clearing Corporations",
-      "regulatorCode": "SEBI",
-      "regulatorName": "Securities and Exchange Board of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-24T00:41:09Z",
-      "documentType": "Publication",
-      "impactScore": 5.1,
-      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
-      "tags": [
-        "Clearing Obligation"
       ],
       "fullText": null,
       "deadline": null
