@@ -1,5 +1,23 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T23:56:17Z",
-  "publications": []
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T00:10:07Z",
+  "publications": [
+    {
+      "id": "C02FF69D-A6F9-5D63-AEA2-467CFF5FE8F7",
+      "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+      "summary": "Bank of Japan published: Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-27T23:50:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    }
+  ]
 }
