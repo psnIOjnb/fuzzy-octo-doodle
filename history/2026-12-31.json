@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T01:16:06Z",
+  "publications": [
+    {
+      "id": "AF84DBB7-3168-5C36-A45A-2EEBCD411CD2",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "regulatorCode": "FRB",
+      "regulatorName": "Federal Reserve Board",
+      "region": "Americas",
+      "publicationDate": "2026-12-30T19:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 3.0,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "ED0A8512-4392-539D-9903-A4174D09499D",
+      "title": "RBI releases the Financial Stability Report, December 2026",
+      "summary": "Today, the Reserve Bank released the December 2026 edition of the Financial Stability Report (FSR) . The FSR reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) on the resilience of the Indian financial system and risks to financial stability. Highlights: The global financial system remained resilient amid heightened geopolitical uncertainty and a reassessment of artificial intelligence (AI) investment prospects, even as financial conditions tightened. Despite the resilience, underlying vulnerabilities&mdash;including elevated global public debt, growing financial interconnectedness linked to AI-related financing, and increasing operational risks driven by cyber-attacks&mdash;could amplify global financial stability risks over time. The Indian economy has demonstrated considerable strength and resilience in the midst of substa",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-30T16:00:00Z",
+      "documentType": "Report",
+      "impactScore": 5.6,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+      "tags": [
+        "Capital Requirements"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "89003540-0053-5A3C-96BF-D0CB72B68E50",
+      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026",
+      "summary": "Tenor 14-day Notified Amount (in &#8377; crore) 1,50,000 Total amount of bids received (in &#8377; crore) 84,625 Amount allotted (in &#8377; crore) 84,625 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1807",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-30T10:20:00Z",
+      "documentType": "Publication",
+      "impactScore": 4.5,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285",
+      "tags": [
+        "General"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "58B5CB4E-A63F-564D-9DE5-5B2858FE036F",
+      "title": "Money Market Operations as on December 29, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,60,377.97 5.94 4.80-8.40 I. Call Money 15,970.49 5.99 4.80-6.10 II. Triparty Repo 4,70,534.05 5.90 5.70-6.03 III. Market Repo 1,64,513.78 6.00 5.25-6.30 IV. Repo in Corporate Bond 9,359.65 7.00 6.55-8.40 B. Term Segment I. Notice Money ** 479.80 5.97 5.70-6.05 II. Term Money @@ 123.00 - 6.20-6.85 III. Triparty Repo 4,015.00 6.24 5.85-6.30 IV. Market Repo 1,674.87 6.32 6.15-6.50 V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation (b) Reverse R",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-30T09:00:00Z",
+      "documentType": "Publication",
+      "impactScore": 5.9,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284",
+      "tags": [
+        "Margin",
+        "Clearing Obligation",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "5D59D9C4-FE96-5E5D-8C7B-70ABEB66AA99",
+      "title": "Payment and Settlement Statistics (Nov.)",
+      "summary": "Bank of Japan published: Payment and Settlement Statistics (Nov.)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-30T02:00:00Z",
+      "documentType": "Report",
+      "impactScore": 3.5,
+      "url": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+      "tags": [
+        "Market Conduct"
+      ],
+      "fullText": null,
+      "deadline": null
+    }
+  ]
+}

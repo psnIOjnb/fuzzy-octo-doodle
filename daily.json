@@ -1,52 +1,18 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T01:30:20Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T01:16:06Z",
   "publications": [
     {
-      "id": "4E548EC6-62C6-5F8B-B09C-B982B01925AE",
-      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
-      "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 30, 2026, as under: Sl. No. Notified Amount (&#8377; crore) Tenor (day) Window Timing Date of Reversal 1 1,50,000 14 09:30 AM to 10:00 AM January 13, 2027 (Wednesday) 2. The operational guidelines for the auction will be same as given in Reserve Bank's Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1805",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-29T19:10:00Z",
-      "documentType": "Publication",
-      "impactScore": 4.5,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
-      "tags": [
-        "General"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "42ACFAB8-E64E-50E1-9C6E-689F31939C5D",
-      "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
-      "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of &#8377;15 lakh (Rupees Fifteen lakh only) on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of the Banking Regulation Act, 1949 (BR Act). This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act. Based on supervisory findings of contravention of statutory provisions and related correspondence in that regard, a notice was issued to the bank advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said provisions. After considering the bank's reply to the notice, additional submissions made by it and oral submissions made during the",
-      "regulatorCode": "RBI",
-      "regulatorName": "Reserve Bank of India",
-      "region": "Asia-Pacific",
-      "publicationDate": "2026-12-29T19:05:00Z",
-      "documentType": "Enforcement Action",
-      "impactScore": 5.0,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
-      "tags": [
-        "Market Conduct"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "524FFB70-38AD-525B-A0F3-AD1763B99641",
-      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-      "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "id": "AF84DBB7-3168-5C36-A45A-2EEBCD411CD2",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
       "regulatorCode": "FRB",
       "regulatorName": "Federal Reserve Board",
       "region": "Americas",
-      "publicationDate": "2026-12-29T19:00:00Z",
+      "publicationDate": "2026-12-30T19:00:00Z",
       "documentType": "Publication",
       "impactScore": 3.0,
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
       "tags": [
         "General"
       ],
@@ -54,69 +20,71 @@
       "deadline": null
     },
     {
-      "id": "C011ADD2-5F1E-506D-AA4C-F937ED810062",
-      "title": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
-      "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of &#8377;10 lakh (Rupees Ten lakh only) on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of the Banking Regulation Act, 1949 (BR Act). This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act. Based on supervisory findings of contravention of statutory provisions and related correspondence in that regard, a notice was issued to the bank advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said provisions. After considering the bank's reply to the notice, additional submissions made by it and oral submissions made during the persona",
+      "id": "ED0A8512-4392-539D-9903-A4174D09499D",
+      "title": "RBI releases the Financial Stability Report, December 2026",
+      "summary": "Today, the Reserve Bank released the December 2026 edition of the Financial Stability Report (FSR) . The FSR reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) on the resilience of the Indian financial system and risks to financial stability. Highlights: The global financial system remained resilient amid heightened geopolitical uncertainty and a reassessment of artificial intelligence (AI) investment prospects, even as financial conditions tightened. Despite the resilience, underlying vulnerabilities&mdash;including elevated global public debt, growing financial interconnectedness linked to AI-related financing, and increasing operational risks driven by cyber-attacks&mdash;could amplify global financial stability risks over time. The Indian economy has demonstrated considerable strength and resilience in the midst of substa",
       "regulatorCode": "RBI",
       "regulatorName": "Reserve Bank of India",
       "region": "Asia-Pacific",
-      "publicationDate": "2026-12-29T19:00:00Z",
-      "documentType": "Enforcement Action",
-      "impactScore": 5.0,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281",
+      "publicationDate": "2026-12-30T16:00:00Z",
+      "documentType": "Report",
+      "impactScore": 5.6,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
       "tags": [
-        "Market Conduct"
+        "Capital Requirements"
       ],
       "fullText": null,
       "deadline": null
     },
     {
-      "id": "C192C940-5884-508A-AC86-E286FCB99410",
-      "title": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
-      "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of &#8377;5 lakh (Rupees Five lakh only) on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of the Banking Regulation Act, 1949 (BR Act). This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act. Based on supervisory findings of contravention of statutory provisions and related correspondence in that regard, a notice was issued to the bank advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said provisions. After considering the bank's reply to the notice, additional submissions made by it and oral submissions made during the personal hearin",
+      "id": "89003540-0053-5A3C-96BF-D0CB72B68E50",
+      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026",
+      "summary": "Tenor 14-day Notified Amount (in &#8377; crore) 1,50,000 Total amount of bids received (in &#8377; crore) 84,625 Amount allotted (in &#8377; crore) 84,625 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1807",
       "regulatorCode": "RBI",
       "regulatorName": "Reserve Bank of India",
       "region": "Asia-Pacific",
-      "publicationDate": "2026-12-29T18:55:00Z",
-      "documentType": "Enforcement Action",
-      "impactScore": 5.0,
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280",
-      "tags": [
-        "Market Conduct"
-      ],
-      "fullText": null,
-      "deadline": null
-    },
-    {
-      "id": "BB60F304-7AE7-590B-8DE3-6F558D3ED685",
-      "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
-      "summary": "One in 8 UK adults (12%) said they would be comfortable allowing a personal AI agent to invest on their behalf without approving every trade, when asked to imagine they had £100 to invest, according to new research from the FCA. The findings accompany a warning from the FCA that consumers should understand what they're giving AI agents permission to do before letting them act on their behalf, including what financial information or accounts they can access and whether they can take actions without asking again.Unlike AI tools that simply provide information, personal AI agents can also take actions on someone's behalf, such as paying bills or making purchases. Consumers see benefits, but want to retain controlConsumers see benefits from personal AI agents, including saving time on research (34%). Around 1 in 5 would be comfortable allowing an AI agent to recommend and carry out a financi",
-      "regulatorCode": "FCA",
-      "regulatorName": "Financial Conduct Authority",
-      "region": "Europe",
-      "publicationDate": "2026-12-29T10:00:00Z",
+      "publicationDate": "2026-12-30T10:20:00Z",
       "documentType": "Publication",
       "impactScore": 4.5,
-      "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285",
       "tags": [
-        "Market Conduct"
+        "General"
       ],
       "fullText": null,
       "deadline": null
     },
     {
-      "id": "CB2EF79E-6FA8-5CF0-88B9-65D6DE9BDE8E",
-      "title": "Minutes of the Standards Advisory Panel - November 2026",
-      "summary": "The latest meeting of the Standards Advisory Panel (SAP)",
-      "regulatorCode": "BOE",
-      "regulatorName": "Bank of England / PRA",
-      "region": "Europe",
-      "publicationDate": "2026-12-29T09:52:26Z",
+      "id": "58B5CB4E-A63F-564D-9DE5-5B2858FE036F",
+      "title": "Money Market Operations as on December 29, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,60,377.97 5.94 4.80-8.40 I. Call Money 15,970.49 5.99 4.80-6.10 II. Triparty Repo 4,70,534.05 5.90 5.70-6.03 III. Market Repo 1,64,513.78 6.00 5.25-6.30 IV. Repo in Corporate Bond 9,359.65 7.00 6.55-8.40 B. Term Segment I. Notice Money ** 479.80 5.97 5.70-6.05 II. Term Money @@ 123.00 - 6.20-6.85 III. Triparty Repo 4,015.00 6.24 5.85-6.30 IV. Market Repo 1,674.87 6.32 6.15-6.50 V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation (b) Reverse R",
+      "regulatorCode": "RBI",
+      "regulatorName": "Reserve Bank of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-30T09:00:00Z",
       "documentType": "Publication",
-      "impactScore": 3.0,
-      "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+      "impactScore": 5.9,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284",
       "tags": [
-        "General"
+        "Margin",
+        "Clearing Obligation",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    },
+    {
+      "id": "5D59D9C4-FE96-5E5D-8C7B-70ABEB66AA99",
+      "title": "Payment and Settlement Statistics (Nov.)",
+      "summary": "Bank of Japan published: Payment and Settlement Statistics (Nov.)",
+      "regulatorCode": "BOJ",
+      "regulatorName": "Bank of Japan",
+      "region": "Asia-Pacific",
+      "publicationDate": "2026-12-30T02:00:00Z",
+      "documentType": "Report",
+      "impactScore": 3.5,
+      "url": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+      "tags": [
+        "Market Conduct"
       ],
       "fullText": null,
       "deadline": null
