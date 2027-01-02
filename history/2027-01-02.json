@@ -1,0 +1,24 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T01:29:58Z",
+  "publications": [
+    {
+      "id": "27622944-DF3A-594A-8CF1-5E1317BD701F",
+      "title": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
+      "summary": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
+      "regulatorCode": "SEBI",
+      "regulatorName": "Securities and Exchange Board of India",
+      "region": "Asia-Pacific",
+      "publicationDate": "2027-01-01T01:34:18Z",
+      "documentType": "Publication",
+      "impactScore": 5.1,
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
+      "tags": [
+        "Clearing Obligation",
+        "Trading Venues"
+      ],
+      "fullText": null,
+      "deadline": null
+    }
+  ]
+}
